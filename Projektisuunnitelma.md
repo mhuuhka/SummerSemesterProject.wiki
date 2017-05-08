@@ -23,6 +23,8 @@ Koska projektin aikataulu on hyvin lyhyt, niin jaadajaada
 
 ## 1.4 Oikeudet
 
+Projektin dokumentaatiota tai lähdekoodia ei saa käyttää kursseilla esimerkkinä tai minään muuna materiaalina kukaan, joka ei ole mainittu alla valtuutettuna. Jokainen ryhmän jäsen kuitenkin saa käyttää materiaalia omaan käyttöönsä parhaansa mukaan.
+
 Oikeudet muutoksiin seuraavilla henkilöillä:
 * Mikko Huuhka
 * Valtteri Kause
@@ -117,11 +119,11 @@ sdfsdf
 
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
-sdfsdf
+Projektin lähdekoodi ja dokumentaatio jätetään githubiin, josta sitä voi jokainen ryhmän jäsen tarvittaessa katselmoida. 
 
 ## 6.3 Projektin virallinen päättäminen
 
-sdfsdfdsf
+Projektin viralliseksi päättymisajaksi on sovitty 8.6.2017, jolloin kurssi päättyy. 
 
 ## 6.4 Lopetustilaisuus
 
