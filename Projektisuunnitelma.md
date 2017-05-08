@@ -44,6 +44,8 @@ sdf
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
+Projektin scrum masterina toimii ....
+
 * Mikko Huuhka vastaa ....
 * Ilkka Simiö vastaa tuotteen kokovaltaisesta testauksesta.
 * Valtteri Kause vastaa ....
@@ -51,8 +53,14 @@ sdf
 * Nico Ruotsalainen vastaa ....
 
 # 3. Projektin ajalliset tavoitteet	
+|Sprint|Aika|Halutut ominaisuudet|
+|----|----|----|
+| Sprint 1 | 8.5 - 14.5 | ASDASD |
+| Sprint 2 | 15.5 - 21.5 | ASDASDS |
+| Sprint 3 | 22.5 - 28.5 | ASDASD |
+| Sprint 4 | 29.5 - 4.6 | ASDASDS |
+| Sprint 5 | 5.6 - 8.6 | ASDASDASD |
 
-sdf
 
 ## 3.1 Osittaminen ja vaiheistus
 
