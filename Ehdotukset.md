@@ -3,4 +3,4 @@ Ehdotelma sivu, Heittäkää ehdotuksia 10.5 mennessä. Muokatkaa siis tätä si
 **Ehdotus!**
 Django frameworkilla luotu webappi, johon toteutetaan testaus robot frameworkilla. Esimerkiks voidaan toteuttaa vaikka verkkokauppa tai jokin vastaava.
 
-![kuva](http://15130-presscdn-0-89.pagely.netdna-cdn.com/wp-content/uploads/2013/09/democracy-shared-1.jpg)
+![kuva](http://secure.benjerry.com/files/live/sites/us/files/values/issues-we-care-about/democracy/democracy-header1.png)
