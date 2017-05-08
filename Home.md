@@ -1,4 +1,4 @@
-Tervetuloa SummerSemesterProjectin wikiin!
+# Tervetuloa SummerSemesterProjectin wikiin!
 
 ![kuva](https://www.comindware.com/blog/wp-content/uploads/2015/09/project-puzzle.jpg)
 Projektissa mukana on ollut seuraavat henkilöt: 
