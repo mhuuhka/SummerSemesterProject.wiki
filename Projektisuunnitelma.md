@@ -55,7 +55,7 @@ Projektin scrum masterina toimii ....
 # 3. Projektin ajalliset tavoitteet	
 |Sprint|Aika| suunniteltu tavoite| testaus |
 |----|----|----|----|
-| Sprint 1 | 8.5 - 14.5 | ASDASD | x |
+| Sprint 1 | 8.5 - 14.5 | projektin aloitus dokumentaatio | x |
 | Sprint 2 | 15.5 - 21.5 | ASDASDS | x |
 | Sprint 3 | 22.5 - 28.5 | ASDASD | x |
 | Sprint 4 | 29.5 - 4.6 | ASDASDS | x |
