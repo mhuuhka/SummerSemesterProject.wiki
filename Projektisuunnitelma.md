@@ -7,10 +7,10 @@ Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen k
 
 Projektia toteuttamassa on seuraavat henkilöt:
 * Mikko Huuhka
-* Valtteri
-* Ilkka
-* Victoria
-* Nico
+* Valtteri Kause
+* Ilkka Simiö
+* Victoria Jelisejeva
+* Nico Ruotsalainen
 
 
 ## 1.2 Tavoitteet ja tehtävät
@@ -25,10 +25,10 @@ Koska projektin aikataulu on hyvin lyhyt, niin jaadajaada
 
 Oikeudet muutoksiin seuraavilla henkilöillä:
 * Mikko Huuhka
-* Valtteri
-* Ilkka
-* Victoria
-* Nico
+* Valtteri Kause
+* Ilkka Simiö
+* Victoria Jelisejeva
+* Nico Ruotsalainen
 
 ## 1.5 Termit ja määritelmät
 
