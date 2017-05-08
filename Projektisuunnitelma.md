@@ -95,7 +95,8 @@ sdfsdf
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
-sdfsdf
+* [Vaatimusmäärittely](https://github.com/H8816/SummerSemesterProject/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [Testisuunnitelma](https://github.com/H8816/SummerSemesterProject/wiki/Testisuunnitelma)
 
 ## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
@@ -103,11 +104,11 @@ sdfsdf
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
-sdfsdf
+Mikäli kolme viidestä projektiryhmän jäsenestä keskeyttää kurssin, on projekti kirjaimellisesti keskeytetty.
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
-sdfsdf
+Projektiryhmä on sopinut keskenään käyttävänsä Watsapp viestintäjärjestelmää pääsääntöisenä viestintäkanavana. Toinen mainittava viestintäväline on Discord.
 
 # 6. Projektin päättyminen
 
@@ -115,11 +116,11 @@ sdfsdf
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
-sdfsdf
+Tuotetta ei oteta käyttöön, joten tuotetta ei varsinaisesti luovuteta. Projekti kuitenkin dokumentaatioineen ja lähdekoodeineen menee opettajan tarkistamaksi.
 
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
-Projektin lähdekoodi ja dokumentaatio jätetään githubiin, josta sitä voi jokainen ryhmän jäsen tarvittaessa katselmoida. 
+Projektin lähdekoodi ja dokumentaatio jätetään githubiin, josta sitä voi jokainen ryhmän jäsen tarvittaessa katselmoida tai käyttää omissa projekteissaan.
 
 ## 6.3 Projektin virallinen päättäminen
 
