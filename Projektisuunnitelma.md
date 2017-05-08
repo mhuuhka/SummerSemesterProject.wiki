@@ -1,7 +1,9 @@
 
 # 1 Johdanto
 
-Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia.
+Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia. Projekti toteutetaan etänä, koska kukin projektin jäsenistä asuu eri paikkakunnilla.
+
+TÄHÄN ESITTELY PROJEKTIN TOTEUTUKSESTÄ LYHYESTI
 
 ## 1.1 Tausta ja lähtökohdat
 
@@ -17,9 +19,11 @@ Projektia toteuttamassa on seuraavat henkilöt:
 
 Projektin tavoitteena on oppia blablabla
 
+TÄHÄN VOI SITTEN TARKENTAA TEHTÄVÄNÄ SEN TARKEMMAN KUVAUKSEN
+
 ## 1.3 Rajaus ja liittymät
 
-Koska projektin aikataulu on hyvin lyhyt, niin jaadajaada
+Koska projektin aikataulu on hyvin lyhyt, niin kovin suurta projektia on mahdotonta toteuttaa. Ryhmä on yhdessä keskustellut projektin aiheesta, ja tullut yhteisymmärrykseen projektin laajuudesta. TÄHÄN NIITÄ YMPÄRISTÖJÄ MITÄ KÄYTETÄÄN
 
 ## 1.4 Oikeudet
 
@@ -39,11 +43,9 @@ dsf
 
 # 2. Projektiorganisaatio
 
-sdfdf
-
 ## 2.1 Organisaation esittely
 
-sdf
+Projektiryhmä koostuu 5 henkilöstä joilla jokaisella on hyvin erityyppinen tausta ohjelmistoalalta. Ryhmän jäsenet ovat Mikko Huuhka, Valtteri Kause, Ilkka Simiö, Nico Ruotsalainen ja Victoria Jelisejeva.
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
@@ -55,6 +57,7 @@ Projektin scrum masterina toimii ....
 * Victoria Jelisejeva vastaa ....
 * Nico Ruotsalainen vastaa ....
 
+Päätöksen teossa toimitaan niin että jokainen esittää mielipiteensä ja toivotaan että päästään yhteisymmärrykseen. Mikäli erimielisyyksiä esiintyy, Scrum master päättää miten toimitaan.
 
 # 3. Projektin ajalliset tavoitteet
 	
