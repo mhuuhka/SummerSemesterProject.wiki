@@ -1,100 +1,119 @@
 
 ## 1 Johdanto
 
-
+Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia.
 
 ## 1.1 Tausta ja lähtökohdat
 
-
+Projektia toteuttamassa on seuraavat henkilöt:
+* Mikko Huuhka
+* Valtteri
+* Ilkka
+* Victoria
+* Nico
 
 
 ## 1.2 Tavoitteet ja tehtävät
 
-
+Projektin tavoitteena on oppia blablabla
 
 ## 1.3 Rajaus ja liittymät
 
-
+Koska projektin aikataulu on hyvin lyhyt, niin jaadajaada
 
 ## 1.4 Oikeudet
 
+Oikeudet muutoksiin seuraavilla henkilöillä:
+* Mikko Huuhka
+* Valtteri
+* Ilkka
+* Victoria
+* Nico
 
 ## 1.5 Termit ja määritelmät
 
+dsf
+
 # 2. Projektiorganisaatio
+
+sdfdf
 
 ## 2.1 Organisaation esittely
 
+sdf
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
-
+sdf
 
 # 3. Projektin ajalliset tavoitteet	
 
+sdf
+
 ## 3.1 Osittaminen ja vaiheistus
 
-
-
+sdfsdf
 
 # 4. Laadunvarmistus
 
-
+sdfsdf
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-
+sdfsdf
 
 ## 4.2 Muutosten hallinta
 
-
+sdfsdf
 
 ## 4.3 Dokumentointi
 
-
+sdfsdf
 
 ## 4.4 Riskien hallinta
 
-
+sdfsdf
 
 ## 4.5 Katselmointikäytäntö
 
-
+sdfsdf
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
-
+sdfsdf
 
 ## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
-
+sdfsdf
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
-
+sdfsdf
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
-
+sdfsdf
 
 # 6. Projektin päättyminen
 
- 
+ sdfsdf
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
-
+sdfsdf
 
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
+sdfsdf
 
 ## 6.3 Projektin virallinen päättäminen
 
+sdfsdfdsf
 
 ## 6.4 Lopetustilaisuus
 
-
+sdfsdfsdf
 
 ## 6.5 Projektin loppuraportti
 
-
+sdfdsfsdf
