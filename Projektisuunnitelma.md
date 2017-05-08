@@ -52,14 +52,15 @@ Projektin scrum masterina toimii ....
 * Victoria Jelisejeva vastaa ....
 * Nico Ruotsalainen vastaa ....
 
-# 3. Projektin ajalliset tavoitteet	
-|Sprint|Aika| suunniteltu tavoite| testaus |
+# 3. Projektin ajalliset tavoitteet
+	
+|Sprint|Aika| suunniteltu tavoite| toteutunut |
 |----|----|----|----|
 | Sprint 1 | 8.5 - 14.5 | Projektisuunnitelma, Testisuunnitelma, Vaatimusmäärittely | x |
-| Sprint 2 | 15.5 - 21.5 | ASDASDS | x |
-| Sprint 3 | 22.5 - 28.5 | ASDASD | x |
-| Sprint 4 | 29.5 - 4.6 | ASDASDS | x |
-| Sprint 5 | 5.6 - 8.6 | ASDASDASD | x |
+| Sprint 2 | 15.5 - 21.5 | Toiminnallinen määrittely, Tyyliopas, Toteutus | - |
+| Sprint 3 | 22.5 - 28.5 | Toteutus, välitapaaminen opettajan kanssa | - |
+| Sprint 4 | 29.5 - 4.6 | Toteutus valmis, testausten viimeistely | - |
+| Sprint 5 | 5.6 - 8.6 | Loppuraportti, Loppuesittely | - |
 
 
 ## 3.1 Osittaminen ja vaiheistus
