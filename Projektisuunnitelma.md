@@ -1,5 +1,5 @@
 
-## 1 Johdanto
+# 1 Johdanto
 
 Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia.
 
@@ -36,6 +36,7 @@ Oikeudet muutoksiin seuraavilla henkilöillä:
 
 dsf
 
+
 # 2. Projektiorganisaatio
 
 sdfdf
@@ -54,6 +55,7 @@ Projektin scrum masterina toimii ....
 * Victoria Jelisejeva vastaa ....
 * Nico Ruotsalainen vastaa ....
 
+
 # 3. Projektin ajalliset tavoitteet
 	
 |Sprint|Aika| suunniteltu tavoite| toteutunut |
@@ -68,6 +70,7 @@ Projektin scrum masterina toimii ....
 ## 3.1 Osittaminen ja vaiheistus
 
 sdfsdf
+
 
 # 4. Laadunvarmistus
 
@@ -106,9 +109,11 @@ sdfsdf
 
 Mikäli kolme viidestä projektiryhmän jäsenestä keskeyttää kurssin, on projekti kirjaimellisesti keskeytetty.
 
+
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
 Projektiryhmä on sopinut keskenään käyttävänsä Watsapp viestintäjärjestelmää pääsääntöisenä viestintäkanavana. Toinen mainittava viestintäväline on Discord.
+
 
 # 6. Projektin päättyminen
 
