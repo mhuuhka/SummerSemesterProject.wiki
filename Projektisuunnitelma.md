@@ -53,8 +53,8 @@ Projektin scrum masterina toimii ....
 * Nico Ruotsalainen vastaa ....
 
 # 3. Projektin ajalliset tavoitteet	
-|Sprint|Aika|Halutut ominaisuudet| testaus |
-|----|----|----|
+|Sprint|Aika| suunniteltu tavoite| testaus |
+|----|----|----|----|
 | Sprint 1 | 8.5 - 14.5 | ASDASD | x |
 | Sprint 2 | 15.5 - 21.5 | ASDASDS | x |
 | Sprint 3 | 22.5 - 28.5 | ASDASD | x |
