@@ -1,7 +1,7 @@
 # Tervetuloa SummerSemesterProjectin wikiin!
 
 ![kuva](https://www.comindware.com/blog/wp-content/uploads/2015/09/project-puzzle.jpg)
-Projektissa mukana on ollut seuraavat henkilöt: 
+Projektissa on ollut mukana seuraavat henkilöt: 
 
 * Mikko Huuhka
 * Ilkka Simiö
