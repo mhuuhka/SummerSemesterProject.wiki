@@ -6,7 +6,7 @@
 
 ## johdanto
 
-Testattavan tuoteena on verkkokauppa, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
+Testattavan tuotteena on verkkokauppa, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
 
 ## projektin esittely
 
