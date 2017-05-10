@@ -13,17 +13,25 @@ tulosteen pitäisi näyttää kutakuinkin tältä:
 
 Sitten vaan ajaa seuraavat komennot:
 
+luo ja navigoi kansioon
+
     `mkdir SummerSemesterProject`
 
-`cd SummerSemesterProject`
+    `cd SummerSemesterProject`
+
+Luo virtuaaliympäristö djangolle
 
     `python -m venv myvenv`
 
-`myvenv\Scripts\activate`
+    `myvenv\Scripts\activate`
+
+Päivittää pip package managerin ja lataa django koneelle
 
     `pip install --upgrade pip`
 
     `pip install django~=1.10.0`
+
+Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubista
 
     `git init`
 
