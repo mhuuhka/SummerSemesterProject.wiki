@@ -29,7 +29,7 @@ Sitten vaan ajaa seuraavat komennot:
 
 `git clone https://mhuuhka/SummerSemesterProject.git`
 
-ohjelman saa käyntiin komennolla:
+## Ohjelman lokaali ajo
 
 `python manage.py runserver`
 
