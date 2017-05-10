@@ -43,4 +43,4 @@ _Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubi
 
 _ja pääset katsomaan sivuja navigoimalla_
 
-    `localhost:8000 tai 127.0.0.1:8000`
+    localhost:8000 tai 127.0.0.1:8000
