@@ -5,7 +5,7 @@ https://tutorial.djangogirls.org/en/python_installation/
 
 tarkista että olet pythonin polulla.
 
-`>python --version`
+`python --version`
 
 tulosteen pitäisi näyttää kutakuinkin tältä:
 
