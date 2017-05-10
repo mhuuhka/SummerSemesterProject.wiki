@@ -9,30 +9,30 @@ tarkista että olet pythonin polulla.
 
 tulosteen pitäisi näyttää kutakuinkin tältä:
 
-    `---python 3.5.1----`
+    `python 3.5.1`
 
 Sitten vaan ajaa seuraavat komennot:
 
-`mkdir SummerSemesterProject`
+    `mkdir SummerSemesterProject`
 
 `cd SummerSemesterProject`
 
-`python -m venv myvenv`
+    `python -m venv myvenv`
 
 `myvenv\Scripts\activate`
 
-`pip install --upgrade pip`
+    `pip install --upgrade pip`
 
-`pip install django~=1.10.0`
+    `pip install django~=1.10.0`
 
-`git init`
+    `git init`
 
-`git clone https://mhuuhka/SummerSemesterProject.git`
+    `git clone https://mhuuhka/SummerSemesterProject.git`
 
 ## Ohjelman lokaali ajo
 
-`python manage.py runserver`
+    `python manage.py runserver`
 
 ja pääset katsomaan sivuja navigoimalla
 
-`localhost:8000 tai 127.0.0.1:8000`
+    `localhost:8000 tai 127.0.0.1:8000`
