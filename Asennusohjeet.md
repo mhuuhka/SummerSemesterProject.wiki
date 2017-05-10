@@ -3,35 +3,35 @@ https://tutorial.djangogirls.org/en/python_installation/
 
 # Djangon asennus
 
-tarkista että olet pythonin polulla, jos tuloste tuottaa jotain muuta kuin alempana mainittu tuloste, olet väärällä polulla
+**tarkista että olet pythonin polulla, jos tuloste tuottaa jotain muuta kuin alempana mainittu tuloste, olet väärällä polulla**
 
     `python --version`
 
-tulosteen pitäisi näyttää kutakuinkin tältä:
+**tulosteen pitäisi näyttää kutakuinkin tältä:**
 
     `python 3.5.1`
 
-Sitten vaan ajaa seuraavat komennot:
+**Sitten vaan ajaa seuraavat komennot:**
 
-luo ja navigoi kansioon
+_luo ja navigoi kansioon_
 
     `mkdir SummerSemesterProject`
 
     `cd SummerSemesterProject`
 
-Luo virtuaaliympäristö djangolle
+_Luo virtuaaliympäristö djangolle_
 
     `python -m venv myvenv`
 
     `myvenv\Scripts\activate`
 
-Päivittää pip package managerin ja lataa django koneelle
+_Päivittää pip package managerin ja lataa django koneelle_
 
     `pip install --upgrade pip`
 
     `pip install django~=1.10.0`
 
-Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubista
+_Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubista_
 
     `git init`
 
@@ -41,6 +41,6 @@ Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubis
 
     `python manage.py runserver`
 
-ja pääset katsomaan sivuja navigoimalla
+_ja pääset katsomaan sivuja navigoimalla_
 
     `localhost:8000 tai 127.0.0.1:8000`
