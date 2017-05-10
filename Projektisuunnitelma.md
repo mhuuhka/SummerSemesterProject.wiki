@@ -71,16 +71,16 @@ Päätöksen teossa toimitaan niin että jokainen esittää mielipiteensä ja to
 
 ## 3.1 Osittaminen ja vaiheistus
 
-sdfsdf
+Projekti on jaettu viiteen sprinttiin. jokainen sprintti on ajaltaan viikon mittainen, ja tuotokseen lisätään ominaisuuksia toisen ja neljännen sprintin aikana. Emsimmäisellä sprintillä tavoitteena on valmistella projekti, pystyttää tuoteympäristö ja ottaa käyttöön tarvittavat työvälineet kehittämiseen ja testaukseen.
 
 
 # 4. Laadunvarmistus
 
-sdfsdf
+Laadunvarmistamiseksi ohjelman kehitysvaiheissa kehittäjät koittavat pitää mahdollisimman hyvin kiinni hyvistä ohjelmankehitysmalleista ja esimerkeistä. Tietoturvallisuuden osalta toteutetaan laadunvarmistus kehittäjien osaamisen mukaan.
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
-sdfsdf
+Jokainen sprintti on hyväksytysti läpäisty kun kaikki sen sprintin ominaisuudet ja testit on saatu valmiiksi. Sprintti siis venyy mikäli ominaisuuksien toteuttamiseen menee enemmän aikaa kuin on sille suunniteltu.
 
 ## 4.2 Muutosten hallinta
 
