@@ -88,7 +88,7 @@ sdfsdf
 
 ## 4.3 Dokumentointi
 
-sdfsdf
+Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklogi löytyy trellosta, linkki trelloon on wikin etusivulla.
 
 ## 4.4 Riskien hallinta
 
@@ -96,7 +96,7 @@ sdfsdf
 
 ## 4.5 Katselmointikäytäntö
 
-sdfsdf
+Kurssin sisältöön kuuluu välitapaaminen opettajan kanssa skypen avulla. Lisäksi toteutus katselmoidaan vielä projektin loppupuolella.
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
@@ -119,7 +119,7 @@ Projektiryhmä on sopinut keskenään käyttävänsä Watsapp viestintäjärjest
 
 # 6. Projektin päättyminen
 
- sdfsdf
+Projekti päättyy 8.5.2017 toivon mukaan valmiiseen tuotteeseen.
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
@@ -135,8 +135,8 @@ Projektin viralliseksi päättymisajaksi on sovitty 8.6.2017, jolloin kurssi pä
 
 ## 6.4 Lopetustilaisuus
 
-sdfsdfsdf
+Lopetustilaisuudeksi voidaan laskea ryhmän loppuesitys projektin tuotoksesta.
 
 ## 6.5 Projektin loppuraportti
 
-sdfdsfsdf
+Loppuraportointi tehdään kurssin vaatimusten mukaan, ja se tuotetaan githubin wikiin.
