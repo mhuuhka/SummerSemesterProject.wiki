@@ -28,3 +28,11 @@ Sitten vaan ajaa seuraavat komennot:
 `git init`
 
 `git clone https://mhuuhka/SummerSemesterProject.git`
+
+ohjelman saa käyntiin komennolla:
+
+`python manage.py runserver`
+
+ja pääset katsomaan sivuja navigoimalla
+
+`localhost:8000 tai 127.0.0.1:8000`
