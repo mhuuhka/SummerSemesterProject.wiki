@@ -19,11 +19,13 @@ _luo ja navigoi kansioon_
 
    `cd SummerSemesterProject`
 
+
 _Luo virtuaaliympäristö djangolle_
 
    `python -m venv myvenv`
 
    `myvenv\Scripts\activate`
+
 
 _Päivittää pip package managerin ja lataa django koneelle_
 
@@ -31,11 +33,13 @@ _Päivittää pip package managerin ja lataa django koneelle_
 
    `pip install django~=1.10.0`
 
+
 _Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubista_
 
    `git init`
 
    `git clone https://mhuuhka/SummerSemesterProject.git`
+
 
 ## Ohjelman lokaali ajo
 
