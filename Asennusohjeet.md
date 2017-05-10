@@ -3,7 +3,7 @@ https://tutorial.djangogirls.org/en/python_installation/
 
 # Djangon asennus
 
-tarkista että olet pythonin polulla.
+tarkista että olet pythonin polulla, jos tuloste tuottaa jotain muuta kuin alempana mainittu tuloste, olet väärällä polulla
 
     `python --version`
 
