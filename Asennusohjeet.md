@@ -5,14 +5,15 @@ https://tutorial.djangogirls.org/en/python_installation/
 
 tarkista että olet pythonin polulla.
 
-`python --version`
+`>python --version`
 
 tulosteen pitäisi näyttää kutakuinkin tältä:
 
+`python 3.5.1
 
+Sitten vaan ajaa seuraavat komennot:
 
-
-`mdir SummerSemesterProject`
+`mkdir SummerSemesterProject`
 
 `cd SummerSemesterProject`
 
