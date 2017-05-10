@@ -19,9 +19,7 @@ Projektia toteuttamassa on seuraavat henkilöt:
 
 ## 1.2 Tavoitteet ja tehtävät
 
-Projektin tavoitteena on oppia blablabla
-
-TÄHÄN VOI SITTEN TARKENTAA TEHTÄVÄNÄ SEN TARKEMMAN KUVAUKSEN
+Projektin tavoitteena on oppia ohjelmistokehityksen malleja ja miten ohjelmistoja tuotetaan oikeaoppisesti. Varsinaista tuotteistusta ei projektin aikana tehdä kehitettävälle tuotteelle.
 
 ## 1.3 Rajaus ja liittymät
 
@@ -37,10 +35,6 @@ Oikeudet muutoksiin seuraavilla henkilöillä:
 * Ilkka Simiö
 * Victoria Jelisejeva
 * Nico Ruotsalainen
-
-## 1.5 Termit ja määritelmät
-
-dsf
 
 
 # 2. Projektiorganisaatio
