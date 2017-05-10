@@ -3,7 +3,9 @@
 
 Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia. Projekti toteutetaan etänä, koska kukin projektin jäsenistä asuu eri paikkakunnilla.
 
-TÄHÄN ESITTELY PROJEKTIN TOTEUTUKSESTÄ LYHYESTI
+Projektina toteutetaan Django frameworkilla tuotettu sivusto, jonne voidaan vapaasti luoda otsikoita joiden alle voidaan luoda vapaata keskustelua. Aiheet ja keskustelut tallentuvat tietokantaan, josta tieto sitten tarvittaessa haetaan. Ohjelman kehityksessä tarvittavia ohjelmointikieliä ovat Python ja HTML.
+
+Kehityksen ohessa tuotteelle luodaan regressio/exploratiivinen testaus Robot frameworkin ja selenium2libraryn avulla. 
 
 ## 1.1 Tausta ja lähtökohdat
 
