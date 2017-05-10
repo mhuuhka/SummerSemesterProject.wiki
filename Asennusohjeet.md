@@ -9,7 +9,7 @@ tarkista että olet pythonin polulla.
 
 tulosteen pitäisi näyttää kutakuinkin tältä:
 
-`python 3.5.1
+`---python 3.5.1----`
 
 Sitten vaan ajaa seuraavat komennot:
 
