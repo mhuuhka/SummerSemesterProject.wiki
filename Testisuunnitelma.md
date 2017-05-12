@@ -102,10 +102,22 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
  Testaus: robotframework käyttää tekstikenttää.  
  Tulos: Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
   
-Feature 6. käyttäjä voi kommentoida muiden postauksia. Testityökalu: Robotframework.  
- Case: käyttäjä kommentoi muiden postauksia.
- Testaus: Robotframework käyttää tekstikenttää.
- Tulos: Hyväksytty, jos tekstikentän käyttäminen onnistuu.  
+### Feature 6. käyttäjä voi kommentoida muiden postauksia
+
+**Case:** käyttäjä kommentoi muiden postauksia
+
+**Automatisoitu:** Kyllä
+
+**Tarvittavat testityökalut:** Robot framework, Selenium2Library
+
+**Esivaatimukset:** asdasd
+
+**Test stepi:**
+1. asd
+2. 1231
+3. asd
+**Testaus:** Robotframework käyttää tekstikenttää
+**Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.  
 
   
   
