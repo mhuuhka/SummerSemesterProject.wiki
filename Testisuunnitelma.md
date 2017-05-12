@@ -22,7 +22,9 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
   
 Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
 
-Tarvittavat estityökalut: Robotframework, Selenium2Library
+Automatisoitu : Kyllä
+
+Tarvittavat testityökalut: Robotframework, Selenium2Library
 
 Esivaatimukset: 
 
@@ -35,14 +37,28 @@ Test stepit:
 
 Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
 
-
-
 Haluttu lopputulos: Tunnusten luominen onnistuu  
   
-Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän.Testityökalu: Robotframework.    
-  Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
-  Testaus: Robotframework   kirjautuu palveluun ja tarkistaa postaukset.  
-  Tulos: hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
+
+**Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän**
+    
+Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
+
+Automatisoitu : Kyllä
+
+Tarvittavat testityökalut: 
+
+Esivaatimukset : 
+
+Test stepit : 
+1. asd
+2. asdasd
+3. dasda
+4. asfasf
+
+Testaus: Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
+
+Tulos: hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
   
 Feature 3. Salasanan vahvuus. Testityökalu: Robotframework.  
    
