@@ -31,8 +31,11 @@ Test stepit:
 3. 12451
 4. 5235r2t
 
-Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle. Testityökalu:Robotframework.  
-Haluttu lopputulos: Tunnusten luominen onnistuu.  
+Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
+
+Testityökalu: Robotframework, Selenium2Library
+
+Haluttu lopputulos: Tunnusten luominen onnistuu  
   
 Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän.Testityökalu: Robotframework.    
   Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
