@@ -21,18 +21,23 @@ Feature 1. Kirjautuminen palveluun. Testityökalu Robotframework: Seleniumlibrar
   Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.  
   Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle. Testityökalu:Robotframework.  
   Tulos: Tunnusten luominen onnistuu.  
+  
 Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän.Testityökalu: Robotframework.    
   Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
   Testaus: Robotframework   kirjautuu palveluun ja tarkistaa postaukset.  
   Tulos: hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
-Feature 3. Salasanan vahvuus. Testityökalu: Robotframework.   
+  
+Feature 3. Salasanan vahvuus. Testityökalu: Robotframework.  
+   
   Case: Salasanan oltava riittävän vahva, ettei sitä voi arvata.  
   Testaus: Robotframework yrittää arvata salasanaa.   
-  Tulos: Hyväksytty, jos salasana on pitävä 
+  Tulos: Hyväksytty, jos salasana on pitävä   
+
 Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella. Testityökalu: Robotframework.  
  Case: Käyttäjä luo henkilöhtaiset tunnukset.  
  Testaus: Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset.   
- Tulos: Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu. 
+ Tulos: Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
+ 
 feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta. Testityökalu: Robotframework.  
  Case: käyttäjä aloittaa aiheen.  
  Testaus: robotframework käyttää tekstikenttää.  
