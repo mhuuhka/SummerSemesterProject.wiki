@@ -17,10 +17,17 @@ Projektina tuotettiin imageboard, joka toimii kaikilla käyttöjärjestelmillä 
 Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa, jossa asennetuna käyttöjärjestelmänä on Linux Ubuntu 16.4 Lts ja testaamiseen soveltuvaa ohjelmistoa Robotframework ja Selenium2library. imageboard testataan regressio testauksella.
 
 ## testattavat ominaisuudet
+
 Feature 1. Kirjautuminen palveluun. Testityökalu Robotframework: Seleniumlibrary2  
-  Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.  
-  Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle. Testityökalu:Robotframework.  
-  Tulos: Tunnusten luominen onnistuu.  
+Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
+Esivaatimukset: 
+Test stepit:
+1.
+2.
+3.
+4.
+Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle. Testityökalu:Robotframework.  
+Haluttu lopputulos: Tunnusten luominen onnistuu.  
   
 Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän.Testityökalu: Robotframework.    
   Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
