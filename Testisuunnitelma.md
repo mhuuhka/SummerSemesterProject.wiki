@@ -40,6 +40,7 @@ Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautuma
 Haluttu lopputulos: Tunnusten luominen onnistuu  
   
 
+
 **Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän**
     
 Case: käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
