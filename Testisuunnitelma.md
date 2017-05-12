@@ -128,12 +128,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 1. asd
 2. 1231
 3. asd
+
 **Testaus:** Robotframework käyttää tekstikenttää
+
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.  
-
-  
-  
-  
-  
- 
-
