@@ -22,10 +22,12 @@ Feature 1. Kirjautuminen palveluun. Testityökalu Robotframework: Seleniumlibrar
 Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
 Esivaatimukset: 
 Test stepit:
-1.
-2.
-3.
-4.
+
+1. asd
+2. 123
+3. 12451
+4. 5235r2t
+
 Testaus: Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle. Testityökalu:Robotframework.  
 Haluttu lopputulos: Tunnusten luominen onnistuu.  
   
