@@ -20,7 +20,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 ### Feature 1. Kirjautuminen palveluun
   
-**Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.**
+**Case:** Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
 
 **Automatisoitu : Kyllä**
 
