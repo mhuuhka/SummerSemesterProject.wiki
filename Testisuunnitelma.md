@@ -41,36 +41,63 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 ### Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän
     
-** Case: ** käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
+**Case:** käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
 
-** Automatisoitu: ** Kyllä
+**Automatisoitu:** Kyllä
 
-** Tarvittavat testityökalut: ** 
+**Tarvittavat testityökalut:** 
 
-** Esivaatimukset: ** 
+**Esivaatimukset:** 
 
-** Test stepit:**
+**Test stepit:**
 1. asd
 2. asdasd
 3. dasda
 4. asfasf
 
-** Testaus: ** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
+**Testaus:** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
 
-** Odotettu lopputulos: ** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
+**Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
   
-### Feature 3. Salasanan vahvuus. Testityökalu: Robotframework.  
+### Feature 3. Salasanan vahvuus  
    
-  Case: Salasanan oltava riittävän vahva, ettei sitä voi arvata.  
-  Testaus: Robotframework yrittää arvata salasanaa.   
-  Tulos: Hyväksytty, jos salasana on pitävä   
+**Case:** Salasanan oltava riittävän vahva, ettei sitä voi arvata  
 
-Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella. Testityökalu: Robotframework.  
- Case: Käyttäjä luo henkilöhtaiset tunnukset.  
- Testaus: Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset.   
- Tulos: Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
+**Automatisoitu:** Kyllä
+
+**Tarvittavat testityökalut:** Robotframework, Selenium2Library
+
+**Esivaatimukset:** asd
+
+**Test stepit:**
+1. asd
+2. asd
+3. asd
+
+**Testaus:** Robotframework yrittää arvata salasanaa.   
+
+**Odotettu lopputulos: Hyväksytty, jos salasana on pitävä   
+
+### Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella
+
+**Case:** Käyttäjä luo henkilöhtaiset tunnukset
+
+**Automatisoitu:** Kyllä
+
+**Tarvittavat testityökalut:** Robotframework, Selenium2Library
+
+**Esivaatimukset:** asdasd
+
+**Test stepit:**
+1. asd
+2. 23
+3. asda
+4. asdasd
+
+**Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
+**Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
  
-feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta. Testityökalu: Robotframework.  
+### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta. Testityökalu: Robotframework.  
  Case: käyttäjä aloittaa aiheen.  
  Testaus: robotframework käyttää tekstikenttää.  
  Tulos: Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
