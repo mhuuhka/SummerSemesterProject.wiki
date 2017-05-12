@@ -1,6 +1,8 @@
 
 ## Dokumentin versio
 
+0.1
+
 ## Materiaalinen luokittelu
 
 
@@ -8,6 +10,8 @@
 
 
 ## Tilaaja
+
+Sanna Määttä
 
 
 # Johdatus
