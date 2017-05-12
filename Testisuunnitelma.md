@@ -18,9 +18,12 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 ## testattavat ominaisuudet
 
-Feature 1. Kirjautuminen palveluun. Testityökalu Robotframework: Seleniumlibrary2  
+Feature 1. Kirjautuminen palveluun. Testityökalu Robotframework: Seleniumlibrary2
+  
 Case: Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
+
 Esivaatimukset: 
+
 Test stepit:
 
 1. asd
