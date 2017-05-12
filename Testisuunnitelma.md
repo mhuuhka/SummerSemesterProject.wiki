@@ -41,7 +41,12 @@ Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnu
 feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta. Testityökalu: Robotframework.  
  Case: käyttäjä aloittaa aiheen.  
  Testaus: robotframework käyttää tekstikenttää.  
- Tulos: Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.
+ Tulos: Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
+Feature 6. käyttäjä voi kommentoida muiden postauksia. Testityökalu: Robotframework.
+ Case käyttäjä kommentoi muiden postauksia.
+ Testaus: Robotframework käyttää tekstikenttää.
+ Tulos: Hyväksytty, jos tekstikentän käyttäminen onnistuu.  
+
   
   
   
