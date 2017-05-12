@@ -1,8 +1,5 @@
 # Testaussuunnitelma
 
-
-
-
 ## johdanto
 
 Testattavan tuotteena on imageboard, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
@@ -76,7 +73,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Testaus:** Robotframework yrittää arvata salasanaa.   
 
-**Odotettu lopputulos: Hyväksytty, jos salasana on pitävä   
+**Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä   
 
 ### Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella
 
@@ -95,6 +92,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 4. asdasd
 
 **Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
+
 **Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
  
 ### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta
