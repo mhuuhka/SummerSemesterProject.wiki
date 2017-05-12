@@ -6,11 +6,11 @@
 
 ## johdanto
 
-Testattavan tuotteena on verkkokauppa, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
+Testattavan tuotteena on imageboard, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
 
 ## projektin esittely
 
-Projektina tuotettiin verkkokauppa, joka toimii kaikilla käyttöjärjestelmillä ja mobiililaitteilla. Verkkokauppa on toiminnaltaan yksinkertainen, toimiva ja vakaa.
+Projektina tuotettiin imageboard, joka toimii kaikilla käyttöjärjestelmillä ja mobiililaitteilla. imageboard on toiminnaltaan yksinkertainen, toimiva ja vakaa.
 
 ## testaaminen
 
