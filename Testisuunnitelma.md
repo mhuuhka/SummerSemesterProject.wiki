@@ -97,10 +97,24 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 **Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
 **Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
  
-### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta. Testityökalu: Robotframework.  
- Case: käyttäjä aloittaa aiheen.  
- Testaus: robotframework käyttää tekstikenttää.  
- Tulos: Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
+### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta
+
+**Case:** käyttäjä aloittaa aiheen
+
+**Automatisoitu:** Kyllä
+
+**Tarvittavat testityökalut:** Robot framework, Selenium2Library¨
+
+**Esivaatimukset:** asd
+
+**Test stepit:**
+1. asd
+2. asd
+3. asd
+
+**Testaus:** robotframework käyttää tekstikenttää
+
+**Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
   
 ### Feature 6. käyttäjä voi kommentoida muiden postauksia
 
