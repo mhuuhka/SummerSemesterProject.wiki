@@ -20,43 +20,43 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 ### Feature 1. Kirjautuminen palveluun
   
-**Case: ** Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
+** Case: ** Käyttäjä kirjautuu palveluun omalla käyttäjätunnuksella.
 
-**Automatisoitu: ** Kyllä
+** Automatisoitu: ** Kyllä
 
-**Tarvittavat testityökalut: ** Robotframework, Selenium2Library
+** Tarvittavat testityökalut: ** Robotframework, Selenium2Library
 
-**Esivaatimukset: **
+** Esivaatimukset: **
 
-**Test stepit: **
+** Test stepit: **
 
 1. asd
 2. 123
 3. 12451
 4. 5235r2t
 
-**Testaus: ** Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
+** Testaus: ** Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
 
-**Haluttu lopputulos: ** Tunnusten luominen onnistuu
+** Haluttu lopputulos: ** Tunnusten luominen onnistuu
   
 
 ### Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän
     
-**Case: ** käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
+** Case: ** käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
 
-**Automatisoitu: ** Kyllä
+** Automatisoitu: ** Kyllä
 
-**Tarvittavat testityökalut: ** 
+** Tarvittavat testityökalut: ** 
 
-**Esivaatimukset: ** 
+** Esivaatimukset: ** 
 
-**Test stepit:**
+** Test stepit:**
 1. asd
 2. asdasd
 3. dasda
 4. asfasf
 
-**Testaus: ** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
+** Testaus: ** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
 
 ** Odotettu lopputulos: ** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
   
