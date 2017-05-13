@@ -25,10 +25,10 @@ Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännö
 ## Teknologiat
 
 Software:
-* Python
-* Git
-* Django
-* Sqlite3
+* Python, ohjelmointikieli ja kirjasto
+* Django, Pythonin framework web devaamiseen
+* Sqlite3, muistinvarainen tietokanta lokaaliin ajoon
+* Git, Versionhallinta ja helpottamaan ryhmätyöskentelyä
 
 Hardware:
 * sumsem.pythonanywhere.com palvelimena
