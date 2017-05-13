@@ -7,7 +7,7 @@
 
 
 ## Oikeudet
-
+Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
 
 ## Tilaaja
 
@@ -19,7 +19,7 @@ Sanna Määttä
 Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.
 
 ## Esittely
-
+Projektin lähtökohta on tuottaa ns. Imageboard, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien välillä.
 
 
 ## Teknologiat
@@ -40,8 +40,10 @@ Hardware:
 
 Varsinaisia vaatimuksia laitteille ei ole.
 
-## Saavutettavuus, Ylläpidettävyys ja Turvallisuus
+## Saavutettavuus, Ylläpidettävyys ja Turvallisuus  
 
+
+Tuotteesta tehdään yksinkertainen, helposti ylläpidettävä ja salasanalla suojattu ympäristö käyttäjille.
 
 
 ## Kuormitus ja Operointi
@@ -65,7 +67,9 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 * Käyttäjän salasana on tarpeeksi vahva jotta sitä ei voi arvata
 
 ## Ei toiminnalliset vaatimukset
-
+ *  siirettävyys(portability), valmis tuote on alustariippumaton.  
+ *  Tietoturva, Käyttäjät yksilöidään käyttäjätunnuksella ja salasanalla.  
+  
 
 ## Esimerkkejä toiminnoista
 
