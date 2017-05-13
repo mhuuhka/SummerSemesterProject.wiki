@@ -16,15 +16,27 @@ Sanna Määttä
 
 # Johdatus
 
+Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.
+
 ## Esittely
 
 
 
 ## Teknologiat
 
+Software:
+* Python
+* Git
+* Django
+* Sqlite3
+
+Hardware:
+* sumsem.pythonanywhere.com palvelimena
+* Jokaisen oma henkilökohtainen tietokone
 
 ## Laitevaatimukset
 
+Varsinaisia vaatimuksia laitteille ei ole.
 
 ## Saavutettavuus, Ylläpidettävyys ja Turvallisuus
 
@@ -32,11 +44,23 @@ Sanna Määttä
 
 ## Kuormitus ja Operointi
 
+pythonanywhere.com palvelin kestää pientä kävijämäärää. 
 
 ## Toiminnaliset vaatimukset
 
+### User Stories
 
+* Käyttäjänä voin kirjautua palveluun jotta palvelun tiedot tallentuvat käyttäjätilille
 
+* Käyttäjänä voin aloittaa aiheen jotta näen muiden mielipiteen aiheesta
+
+* Käyttänänä voin kommentoida toisten käyttäjien aiheita jotka kiinnostavat
+
+* Kirjautuneena käyttäjänä voin tarkistaa omien postausteni määrän
+
+* Käyttäjä ei voi rekisteröityä valmiiksi varatulla käyttäjätunnuksella
+
+* Käyttäjän salasana on tarpeeksi vahva jotta sitä ei voi arvata
 ## Ei toiminnalliset vaatimukset
 
 
