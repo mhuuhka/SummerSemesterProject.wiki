@@ -22,7 +22,7 @@ Projektin tilaaja, eli kurssin opettaja on ohjeistanut ohjelmistoprojektin onnis
   
 "************************Ohjeet aiheen valintaan************************
 
-Kukin ryhmä saa keksiä itselleen tehtävänannon  
+`Kukin ryhmä saa keksiä itselleen tehtävänannon  
 
 Ohjelman tulee tehdä (tai ohjelmalla voi tehdä) jotain konkreettista  
 
@@ -32,12 +32,12 @@ Ohjelma toteutetaan jollakin korkean tason ohjelmointikielellä (html ei ole ohj
 
 Valitkaa sellainen harjoitustyöaihe, jonka osaatte myös koodata!  
 
-Ohjelmaa ei ole toteutettu ennen (harjoitustyönä tai muuna projektina) eikä se ole minkään muun kurssin harjoitustyö  
+Ohjelmaa ei ole toteutettu ennen (harjoitustyönä tai muuna projektina) eikä se ole minkään muun kurssin harjoitustyö` 
 
 **Ohjeet harjoitustyön toteuttamiseen**
 
 
-Ohjelman tulee toimia oikein  
+`Ohjelman tulee toimia oikein  
 
 Ohjelman tulee käsitellä virhetilanteet asiallisesti (esimerkiksi tulostaa käyttäjälle virheilmoituksen)  
 
@@ -45,7 +45,7 @@ Ohjelmassa saa olla graafinen käyttöliittymä, mutta myös tekstipohjainen kä
 
 Ohjelmakoodin tulee noudattaa tyyliopasta ja hyviä ohjelmointikäytäntöjä  
 
-Koodin saa toteuttaa itse valitsemallanne ohjelmointikielellä ja ohjelmointiympäristöllä"  
+Koodin saa toteuttaa itse valitsemallanne ohjelmointikielellä ja ohjelmointiympäristöllä"  `
 
 
 ## Esittely
