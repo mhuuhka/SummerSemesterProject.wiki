@@ -29,6 +29,8 @@ Software:
 * Django, Pythonin framework web devaamiseen
 * Sqlite3, muistinvarainen tietokanta lokaaliin ajoon
 * Git, Versionhallinta ja helpottamaan ryhmätyöskentelyä
+* Robot framework, automatisoituun testaamiseen
+* 
 
 Hardware:
 * sumsem.pythonanywhere.com palvelimena
