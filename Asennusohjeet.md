@@ -42,7 +42,7 @@ Avaa koneeltasi git bash komentorivi, ja navigoi SummerSemesterProject kansiion 
 
    `git init`
 
-   `git clone https://mhuuhka/SummerSemesterProject.git`
+   `git clone https://github.com/mhuuhka/SummerSemesterProject.git`
 
 
 ## Ohjelman lokaali ajo
