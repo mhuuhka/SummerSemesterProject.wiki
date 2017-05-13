@@ -18,9 +18,9 @@ Sanna Määttä, Turun ammattikorkeakoulu
 
 Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.   
  
-Projektin tilaaja ja kurssin opettaja on ohjeistanut ohjelmistoprojektin onnistumiseksi seuraavat vaatimukset:
+Projektin tilaaja, eli kurssin opettaja on ohjeistanut ohjelmistoprojektin onnistumiseksi seuraavat vaatimukset:
   
-Ohjeet aiheen valintaan
+"************************Ohjeet aiheen valintaan************************
 
 Kukin ryhmä saa keksiä itselleen tehtävänannon  
 
@@ -34,7 +34,7 @@ Valitkaa sellainen harjoitustyöaihe, jonka osaatte myös koodata!
 
 Ohjelmaa ei ole toteutettu ennen (harjoitustyönä tai muuna projektina) eikä se ole minkään muun kurssin harjoitustyö  
 
-Ohjeet harjoitustyön toteuttamiseen  
+************************Ohjeet harjoitustyön toteuttamiseen ************************ 
 
 
 Ohjelman tulee toimia oikein  
@@ -45,7 +45,7 @@ Ohjelmassa saa olla graafinen käyttöliittymä, mutta myös tekstipohjainen kä
 
 Ohjelmakoodin tulee noudattaa tyyliopasta ja hyviä ohjelmointikäytäntöjä  
 
-Koodin saa toteuttaa itse valitsemallanne ohjelmointikielellä ja ohjelmointiympäristöllä  
+Koodin saa toteuttaa itse valitsemallanne ohjelmointikielellä ja ohjelmointiympäristöllä"  
 
 
 ## Esittely
