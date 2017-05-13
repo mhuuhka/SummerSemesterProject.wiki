@@ -68,9 +68,11 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 ## Esimerkkejä toiminnoista
 
 ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
+
 [ylilauta](https://ylilauta.org/ruokajajuoma/)
 
 4chan.org
+
 [4chan](http://boards.4chan.org/g/)
 
 ## Aikataulu
