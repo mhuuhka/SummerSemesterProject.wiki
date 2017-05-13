@@ -67,9 +67,9 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 **Esivaatimukset:** asd
 
 **Test stepit:**
-1. asd
-2. asd
-3. asd
+1. Robotframework menee sivulle.
+2. Robotframework syöttää käyttäjätunnuksen.
+3. Robotframework syöttää salasanoja satunnaisesti.
 
 **Testaus:** Robotframework yrittää arvata salasanaa.   
 
@@ -83,13 +83,13 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robotframework, Selenium2Library
 
-**Esivaatimukset:** asdasd
+**Esivaatimukset:** 
 
 **Test stepit:**
-1. asd
-2. 23
-3. asda
-4. asdasd
+1. Robotframework menee sivustolle.
+2. Robotframework yrittää luoda jo olemassa olevaa käyttäjätunnusta.
+
+
 
 **Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
 
@@ -103,12 +103,14 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robot framework, Selenium2Library¨
 
-**Esivaatimukset:** asd
+**Esivaatimukset:** 
 
 **Test stepit:**
-1. asd
-2. asd
-3. asd
+1. Robotframework menee sivustolle
+2. Robotframework kirjautuu sivustolle toimivalla tunnuksella.
+3. Robotframework aloittaa uuden aiheen.  
+4. Robotframework testaa muiden kommenttikentän.  
+
 
 **Testaus:** robotframework käyttää tekstikenttää
 
@@ -122,12 +124,12 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robot framework, Selenium2Library
 
-**Esivaatimukset:** asdasd
+**Esivaatimukset:** 
 
 **Test stepit:**
-1. asd
-2. 1231
-3. asd
+1. Robotframework menee sivustolle.
+2. Robotframework kirjautuu sisälle toimivalla käyttäjätunnuksella.
+3. Robotframework yrittää kommentoida muiden postauksia.
 
 **Testaus:** Robotframework käyttää tekstikenttää
 
