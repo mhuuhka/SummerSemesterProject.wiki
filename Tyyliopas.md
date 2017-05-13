@@ -1,8 +1,8 @@
 # Ikkunoiden ulkoasu ja käyttäytyminen
 
-![etusivu](http://imgur.com/a/GEHLY)
+![etusivu](http://imgur.com/ElUPWtz)
 
-![postaus](http://imgur.com/a/mcOlG)
+![postaus](http://imgur.com/FdymYDS)
 
 # Ikkunoiden käyttö
 
