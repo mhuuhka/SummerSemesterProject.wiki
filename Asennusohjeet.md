@@ -1,6 +1,8 @@
 # Pythonin asennus
 https://tutorial.djangogirls.org/en/python_installation/
 
+# Gitin asennus
+https://tutorial.djangogirls.org/en/deploy/
 # Djangon asennus
 
 **tarkista että olet pythonin polulla, jos tuloste tuottaa jotain muuta kuin alempana mainittu tuloste, olet väärällä polulla**
