@@ -71,6 +71,7 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 ## Ei toiminnalliset vaatimukset
  *  siirettävyys(portability), valmis tuote on alustariippumaton.  
  *  Tietoturva, Käyttäjät yksilöidään käyttäjätunnuksella ja salasanalla.  
+ * Ohjelmiston testaaminen.  
   
 
 ## Esimerkkejä toiminnoista
