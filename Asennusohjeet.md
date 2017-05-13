@@ -45,7 +45,7 @@ _Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubi
 
 ## Ohjelman lokaali ajo
 
-    `Navigoi kansiion jossa on tiedosto nimeltään manage.py`
+   `Navigoi kansiion jossa on tiedosto nimeltään manage.py`
 
    `python manage.py runserver`
 
