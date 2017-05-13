@@ -61,11 +61,17 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 * Käyttäjä ei voi rekisteröityä valmiiksi varatulla käyttäjätunnuksella
 
 * Käyttäjän salasana on tarpeeksi vahva jotta sitä ei voi arvata
+
 ## Ei toiminnalliset vaatimukset
 
 
 ## Esimerkkejä toiminnoista
 
+ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
+[ylilauta](https://ylilauta.org/ruokajajuoma/)
+
+4chan.org
+[4chan](http://boards.4chan.org/g/)
 
 ## Aikataulu
 
