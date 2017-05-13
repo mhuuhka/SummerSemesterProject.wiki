@@ -82,6 +82,12 @@ ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
 
 # Sidosryhmät ja asiakkaat
 
+Asiakkaaksi voidaan määritellä kurssin vetäjä Sanna Määttä.
+
 ## Sidosryhmät
 
+Projekti on monen eri suomen ammattikorkeakoulun opiskelijoiden yhteistyö, joten alla on lueteltu sidosryhmät:
 
+* Jamk, Jyväskylän ammattikorkeakoulu
+* TurkuAMK, Turun ammattikorkeakoulu
+* Muiden amkit
