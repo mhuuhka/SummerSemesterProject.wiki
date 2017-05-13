@@ -18,6 +18,7 @@ Projektia toteuttamassa on seuraavat henkilöt:
 Mikko Huuhka on neljännen vuoden ohjelmistotekniikan opiskelija.  
 Valtteri Kause on toisen vuoden tietojenkäsittelyn tradenomiopiskelija.   
 Ilkka Sirniö on ensimmäisen vuoden tietojenkäsittelyn opiskelija.
+Victoria Jelisejeva on ensimmäisen vuoden tietojenkäsittelyn opiskelija.
 
 
 ## 1.2 Tavoitteet ja tehtävät
