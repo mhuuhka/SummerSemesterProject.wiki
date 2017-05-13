@@ -40,7 +40,7 @@ Oikeudet muutoksiin seuraavilla henkilöillä:
 
 ## 2.1 Organisaation esittely
 
-Projektiryhmä koostuu 5 henkilöstä joilla jokaisella on hyvin erityyppinen tausta ohjelmistoalalta. Ryhmän jäsenet ovat Mikko Huuhka, Valtteri Kause, Ilkka Simiö, Nico Ruotsalainen ja Victoria Jelisejeva.
+Projektiryhmä koostuu neljästä henkilöstä joilla jokaisella on hyvin erityyppinen tausta ohjelmistoalalta. Ryhmän jäsenet ovat Mikko Huuhka, Valtteri Kause, Ilkka Simiö ja Victoria Jelisejeva.
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
