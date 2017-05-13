@@ -81,6 +81,7 @@ ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
 
 ## Aikataulu
 
+[Trello](https://trello.com/b/gXIJX5I4/sprint1)
 
 # Sidosryhmät ja asiakkaat
 
