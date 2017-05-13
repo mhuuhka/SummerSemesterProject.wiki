@@ -15,6 +15,7 @@ Projektia toteuttamassa on seuraavat henkilöt:
 * Ilkka Simiö
 * Victoria Jelisejeva
 
+Mikko Huuhka on neljännen vuoden ohjelmistotekniikan opiskelija.
 
 ## 1.2 Tavoitteet ja tehtävät
 
@@ -86,7 +87,11 @@ Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklogi löytyy trellosta, l
 
 ## 4.4 Riskien hallinta
 
-sdfsdf
+Riskienhallinta suunnitelma on esitelty alla:
+
+| Numero | Nimike | Vakavuus ( 1 - 5) | Indikaattorit | Korjausmetodit |
+|----|----|----|----|----|
+| 1 | Aikataulut menee pieleen | 3 | Edellisen sprintin työt venyvät nykyiselle sprintille | Tiimi yrittää kiriä aikataulua kiinni tekemällä enemmän tunteja | 
 
 ## 4.5 Katselmointikäytäntö
 
@@ -108,7 +113,7 @@ Projektiryhmä on sopinut keskenään käyttävänsä Watsapp viestintäjärjest
 
 # 6. Projektin päättyminen
 
-Projekti päättyy 8.5.2017 toivon mukaan valmiiseen tuotteeseen.
+Projekti päättyy 8.5.2017 valmiiseen tuotteeseen.
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
