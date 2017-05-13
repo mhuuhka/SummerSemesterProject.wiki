@@ -69,11 +69,11 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 
 ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
 
-[ylilauta](https://ylilauta.org/ruokajajuoma/)
+* [ylilauta](https://ylilauta.org/ruokajajuoma/)
 
 4chan.org
 
-[4chan](http://boards.4chan.org/g/)
+* [4chan](http://boards.4chan.org/g/)
 
 ## Aikataulu
 
