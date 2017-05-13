@@ -4,7 +4,7 @@
 0.1
 
 ## Materiaalinen luokittelu
-
+Materiaali on luokiteltu julkiseksi.
 
 ## Oikeudet
 Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
