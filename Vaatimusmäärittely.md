@@ -11,7 +11,7 @@ Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Victor
 
 ## Tilaaja
 
-Sanna Määttä
+Sanna Määttä, Turun ammattikorkeakoulu
 
 
 # Johdatus
