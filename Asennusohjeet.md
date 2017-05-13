@@ -47,6 +47,12 @@ _Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubi
 
    `Navigoi kansiion jossa on tiedosto nimeltään manage.py`
 
+Luo tietokanta komennolla 
+
+   `python manage.py migrate`
+
+Aloita palvelin käskyllä
+
    `python manage.py runserver`
 
 _ja pääset katsomaan sivuja navigoimalla_
