@@ -71,7 +71,7 @@ ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
 
 * [ylilauta](https://ylilauta.org/ruokajajuoma/)
 
-4chan.org
+4chan.org, englanninkielinen, länsimaissa kenties tunnetuin chan-tyyppinen kuvafoorumi.
 
 * [4chan](http://boards.4chan.org/g/)
 
