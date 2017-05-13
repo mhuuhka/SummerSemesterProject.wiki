@@ -1,9 +1,9 @@
 
 ## Dokumentin versio
 
-0.1
+0.9
 
-## Materiaalinen luokittelu
+## Materiaalen luokittelu
 Materiaali on luokiteltu julkiseksi.
 
 ## Oikeudet
@@ -16,7 +16,23 @@ Sanna Määttä, Turun ammattikorkeakoulu
 
 # Johdatus
 
-Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.
+Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.  
+Projektin tilaaja ja kurssin opettaja on ohjeistanut ohjelmistoprojektin onnistumiseksi seuraavat vaatimukset:
+Ohjeet aiheen valintaan
+
+Kukin ryhmä saa keksiä itselleen tehtävänannon
+Ohjelman tulee tehdä (tai ohjelmalla voi tehdä) jotain konkreettista
+Ohjelmassa tulee olla vähintään 4 toimintoa
+Ohjelma toteutetaan jollakin korkean tason ohjelmointikielellä (html ei ole ohjelmointikieli vaan merkkauskieli)
+Valitkaa sellainen harjoitustyöaihe, jonka osaatte myös koodata!
+Ohjelmaa ei ole toteutettu ennen (harjoitustyönä tai muuna projektina) eikä se ole minkään muun kurssin harjoitustyö
+Ohjeet harjoitustyön toteuttamiseen
+
+Ohjelman tulee toimia oikein
+Ohjelman tulee käsitellä virhetilanteet asiallisesti (esimerkiksi tulostaa käyttäjälle virheilmoituksen)
+Ohjelmassa saa olla graafinen käyttöliittymä, mutta myös tekstipohjainen käy
+Ohjelmakoodin tulee noudattaa tyyliopasta ja hyviä ohjelmointikäytäntöjä
+Koodin saa toteuttaa itse valitsemallanne ohjelmointikielellä ja ohjelmointiympäristöllä
 
 ## Esittely
 Projektin lähtökohta on tuottaa ns. Imageboard, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien välillä.
