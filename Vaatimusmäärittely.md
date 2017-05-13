@@ -67,6 +67,8 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 
 ## Esimerkkejä toiminnoista
 
+Tarkoitus on totetuttaa alla olevien linkkien mukainen sivusto, jonne voidaan lankoihin kirjoittaa vaikkapa esimerkiksi omia mielipiteitä politiikasta, ilmaista omia mieliruokiaan, tai vaikkapa hakea vertaistukea omiin ongelmiin muilta käyttäjiltä.
+
 ylilauta.org, suomalaisten nuorten nettikeskustelupalsta
 
 * [ylilauta](https://ylilauta.org/ruokajajuoma/)
