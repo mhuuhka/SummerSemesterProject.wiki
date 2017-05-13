@@ -22,7 +22,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robotframework, Selenium2Library
 
-**Esivaatimukset:**
+**Esivaatimukset:** Palvelin tulee olla päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
 **Test stepit:**
 
@@ -38,13 +38,13 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 ### Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän
     
-**Case:** käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
+**Case:** Käyttäjä kirjautuu palveluun ja tarkistaa postaukset.  
 
 **Automatisoitu:** Kyllä
 
-**Tarvittavat testityökalut:** 
+**Tarvittavat testityökalut:** Palvelin tulee olla päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
-**Esivaatimukset:** 
+**Esivaatimukset:** Palvelin tulee olla päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
 **Test stepit:**
 1. Robotframework menee palvelun verkkosivulle.
@@ -64,7 +64,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robotframework, Selenium2Library
 
-**Esivaatimukset:** asd
+**Esivaatimukset:** Palvelin päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
 **Test stepit:**
 1. Robotframework menee sivulle.
@@ -83,7 +83,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robotframework, Selenium2Library
 
-**Esivaatimukset:** 
+**Esivaatimukset:** Palvelin tulee olla päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
 **Test stepit:**
 1. Robotframework menee sivustolle.
@@ -103,7 +103,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robot framework, Selenium2Library¨
 
-**Esivaatimukset:** 
+**Esivaatimukset:** Palvelin päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa
 
 **Test stepit:**
 1. Robotframework menee sivustolle
@@ -124,7 +124,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Tarvittavat testityökalut:** Robot framework, Selenium2Library
 
-**Esivaatimukset:** 
+**Esivaatimukset:** Palvelin päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
 
 **Test stepit:**
 1. Robotframework menee sivustolle.
