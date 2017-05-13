@@ -48,7 +48,7 @@ Projektiryhmä koostuu neljästä henkilöstä joilla jokaisella on hyvin erityy
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
-Projektin scrum masterina toimii ....
+Projektin scrum masterina toimii jokaisessa sprintissä eri ryhmän jäsen kiertävästi.
 
 * Mikko Huuhka vastaa Tietokannoista, sen yhteyksistä ja avustaa Ilkkaa testauksessa
 * Ilkka Simiö vastaa tuotteen kokovaltaisesta testauksesta.
@@ -83,7 +83,7 @@ Jokainen sprintti on hyväksytysti läpäisty kun kaikki sen sprintin ominaisuud
 
 ## 4.2 Muutosten hallinta
 
-sdfsdf
+
 
 ## 4.3 Dokumentointi
 
@@ -117,7 +117,7 @@ Projektiryhmä on sopinut keskenään käyttävänsä Watsapp viestintäjärjest
 
 # 6. Projektin päättyminen
 
-Projekti päättyy 8.5.2017 valmiiseen tuotteeseen.
+Projekti päättyy 8.6.2017 valmiiseen tuotteeseen.
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
