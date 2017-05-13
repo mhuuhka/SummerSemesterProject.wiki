@@ -93,4 +93,4 @@ Projekti on monen eri suomen ammattikorkeakoulun opiskelijoiden yhteistyö, jote
 
 * Jamk, Jyväskylän ammattikorkeakoulu
 * TurkuAMK, Turun ammattikorkeakoulu
-* Muiden amkit
+* Samk, Satakunnan ammattikorkeakoulu
