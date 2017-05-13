@@ -50,7 +50,7 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 
 ### User Stories
 
-* Käyttäjänä voin kirjautua palveluun jotta palvelun tiedot tallentuvat käyttäjätilille
+* Käyttäjänä voin kirjautua palveluun jotta palvelussa tekemäni muutokset tallentuvat tililleni
 
 * Käyttäjänä voin aloittaa aiheen jotta näen muiden mielipiteen aiheesta
 
