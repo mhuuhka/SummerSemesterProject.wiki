@@ -34,7 +34,7 @@ Valitkaa sellainen harjoitustyöaihe, jonka osaatte myös koodata!
 
 Ohjelmaa ei ole toteutettu ennen (harjoitustyönä tai muuna projektina) eikä se ole minkään muun kurssin harjoitustyö  
 
-************************Ohjeet harjoitustyön toteuttamiseen ************************ 
+**Ohjeet harjoitustyön toteuttamiseen**
 
 
 Ohjelman tulee toimia oikein  
