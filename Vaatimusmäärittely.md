@@ -42,7 +42,6 @@ Varsinaisia vaatimuksia laitteille ei ole.
 
 ## Saavutettavuus, Ylläpidettävyys ja Turvallisuus  
 
-
 Tuotteesta tehdään yksinkertainen, helposti ylläpidettävä ja salasanalla suojattu ympäristö käyttäjille.
 
 
