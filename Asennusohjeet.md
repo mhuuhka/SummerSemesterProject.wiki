@@ -38,6 +38,8 @@ _Päivittää pip package managerin ja lataa django koneelle_
 
 _Alustaa kansion gitin repositorio kansioksi ja lataa djangon asennukset githubista_
 
+Avaa koneeltasi git bash komentorivi, ja navigoi SummerSemesterProject kansiion ja suorita seuraavat käskyt
+
    `git init`
 
    `git clone https://mhuuhka/SummerSemesterProject.git`
