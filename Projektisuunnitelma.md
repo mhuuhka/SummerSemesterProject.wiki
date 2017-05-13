@@ -14,7 +14,6 @@ Projektia toteuttamassa on seuraavat henkilöt:
 * Valtteri Kause
 * Ilkka Simiö
 * Victoria Jelisejeva
-* Nico Ruotsalainen
 
 
 ## 1.2 Tavoitteet ja tehtävät
@@ -34,7 +33,6 @@ Oikeudet muutoksiin seuraavilla henkilöillä:
 * Valtteri Kause
 * Ilkka Simiö
 * Victoria Jelisejeva
-* Nico Ruotsalainen
 
 
 # 2. Projektiorganisaatio
@@ -99,14 +97,9 @@ Kurssin sisältöön kuuluu välitapaaminen opettajan kanssa skypen avulla. Lis�
 * [Vaatimusmäärittely](https://github.com/H8816/SummerSemesterProject/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 * [Testisuunnitelma](https://github.com/H8816/SummerSemesterProject/wiki/Testisuunnitelma)
 
-## 4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
-
-sdfsdf
-
-## 4.8 Projektin keskeyttämiskriteerit
+## 4.7 Projektin keskeyttämiskriteerit
 
 Mikäli kolme viidestä projektiryhmän jäsenestä keskeyttää kurssin, on projekti kirjaimellisesti keskeytetty.
-
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
