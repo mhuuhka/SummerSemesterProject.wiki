@@ -50,6 +50,9 @@ Tuotteesta tehdään yksinkertainen, helposti ylläpidettävä ja salasanalla su
 pythonanywhere.com palvelin kestää pientä kävijämäärää. 
 
 ## Toiminnaliset vaatimukset
+* Kirjautuminen käyttäjätunnuksella ja salasanalla palveluun.  
+* Tekstikentän käyttäminen ja omien postausten tarkastaminen.  
+* Vastaaminen muiden käyttäjien aloittamiin lankoihin.   
 
 ### User Stories
 
