@@ -26,10 +26,10 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Test stepit:**
 
-1. asd
-2. 123
-3. 12451
-4. 5235r2t
+1. Robotframework menee sivulle. 
+2. Robotframework luo palveluun  käyttäjätunnuksen.
+3. Robotframework syöttää luodun tunnuksen.
+4. Kirjautuminen palveluun onnistuu.
 
 **Testaus:** Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
 
@@ -47,10 +47,10 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 **Esivaatimukset:** 
 
 **Test stepit:**
-1. asd
-2. asdasd
-3. dasda
-4. asfasf
+1. Robotframework menee palvelun verkkosivulle.
+2. Robotframework kirjautuu palveluun toimivalla käyttäjätunnuksella.
+3. Robotframework kokeilee tarkistaa postaukset. 
+
 
 **Testaus:** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
 
@@ -124,7 +124,7 @@ Projetin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa,
 
 **Esivaatimukset:** asdasd
 
-**Test stepi:**
+**Test stepit:**
 1. asd
 2. 1231
 3. asd
