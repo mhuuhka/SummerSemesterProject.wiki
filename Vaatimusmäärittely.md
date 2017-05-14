@@ -86,20 +86,20 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 
 ### User Stories
 
-* Käyttäjänä voin kirjautua palveluun jotta palvelussa tekemäni muutokset tallentuvat tililleni
+* Käyttäjänä voin kirjautua palveluun, jotta palvelussa tekemäni muutokset tallentuvat tililleni
 
-* Käyttäjänä voin aloittaa aiheen jotta näen muiden mielipiteen aiheesta
+* Käyttäjänä voin aloittaa aiheen, jotta näen muiden mielipiteen aiheesta
 
-* Käyttänänä voin kommentoida toisten käyttäjien aiheita jotka kiinnostavat
+* Käyttänänä voin kommentoida toisten käyttäjien aiheita, jotka kiinnostavat
 
 * Kirjautuneena käyttäjänä voin tarkistaa omien postausteni määrän
 
 * Käyttäjä ei voi rekisteröityä valmiiksi varatulla käyttäjätunnuksella
 
-* Käyttäjän salasana on tarpeeksi vahva jotta sitä ei voi arvata
+* Käyttäjän salasana on tarpeeksi vahva, jotta sitä ei voi arvata
 
 ## Ei toiminnalliset vaatimukset
- *  siirettävyys(portability), valmis tuote on alustariippumaton.  
+ *  Siirettävyys(portability), valmis tuote on alustariippumaton.  
  *  Tietoturva, Käyttäjät yksilöidään käyttäjätunnuksella ja salasanalla.  
  * Ohjelmiston testaaminen.  
   
