@@ -5,8 +5,7 @@
 Projektissa on ollut mukana seuraavat henkilöt: 
 
 * Mikko Huuhka
-* Ilkka Simiö
+* Ilkka Sirniö
 * Valtteri Kause
-* Nico Ruotsalainen
 * Victoria Jelisejeva
 
