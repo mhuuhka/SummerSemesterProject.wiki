@@ -12,7 +12,7 @@ Kehityksen ohessa tuotteelle luodaan regressio/exploratiivinen testaus Robot fra
 Projektia toteuttamassa on seuraavat henkilöt:
 * Mikko Huuhka
 * Valtteri Kause
-* Ilkka Simiö
+* Ilkka Sirniö
 * Victoria Jelisejeva
 
 Mikko Huuhka on neljännen vuoden ohjelmistotekniikan opiskelija.  
