@@ -27,7 +27,7 @@ Projektin tavoitteena on oppia ohjelmistokehityksen malleja ja miten ohjelmistoj
 
 ## 1.3 Rajaus ja liittymät
 
-Koska projektin aikataulu on hyvin lyhyt, niin kovin suurta projektia on mahdotonta toteuttaa. Ryhmä on yhdessä keskustellut projektin aiheesta, ja tullut yhteisymmärrykseen projektin laajuudesta. TÄHÄN NIITÄ YMPÄRISTÖJÄ MITÄ KÄYTETÄÄN
+Koska projektin aikataulu on hyvin lyhyt, niin kovin suurta projektia on mahdotonta toteuttaa. Ryhmä on yhdessä keskustellut projektin aiheesta, ja tullut yhteisymmärrykseen projektin laajuudesta.
 
 ## 1.4 Oikeudet
 
@@ -87,7 +87,7 @@ Jokainen sprintti on hyväksytysti läpäisty kun kaikki sen sprintin ominaisuud
 
 ## 4.3 Dokumentointi
 
-Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklogi löytyy trellosta, linkki trelloon on wikin etusivulla.
+Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklog löytyy trellosta, linkki trelloon on wikin etusivulla.
 
 ## 4.4 Riskien hallinta
 
@@ -121,7 +121,7 @@ Projekti päättyy 8.6.2017 valmiiseen tuotteeseen.
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
-Tuotetta ei oteta käyttöön, joten tuotetta ei varsinaisesti luovuteta. Projekti kuitenkin dokumentaatioineen ja lähdekoodeineen menee opettajan tarkistamaksi.
+Tuotetta ei oteta käyttöön, joten tuotetta ei varsinaisesti luovuteta. Projekti kuitenkin dokumentaatioineen ja lähdekoodeineen menee opettajan tarkistettavaksi.
 
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
