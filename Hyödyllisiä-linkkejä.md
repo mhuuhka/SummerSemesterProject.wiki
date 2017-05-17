@@ -11,3 +11,6 @@
 ## Softa
 ### Django
 * _Djangon tutoriaali :_ https://tutorial.djangogirls.org/en/
+
+## Markdown cheatsheet (githubin kirjoitustyyli)
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
