@@ -20,9 +20,9 @@
 
 * Luokat on nimetty järkevästi tai pythonin toimintaperiaatteiden mukaan
 * luokam koodit on järjestelty seuraavasti
-1. Luokan toiminta selitetty kommentein
-2. muuttujat
-3. Metodit ja funktiot
+   1. Luokan toiminta selitetty kommentein
+   2. muuttujat
+   3. Metodit ja funktiot
 
 ## Metodit ja funktiot
 
