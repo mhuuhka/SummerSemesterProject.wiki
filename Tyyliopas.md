@@ -10,7 +10,7 @@
    4. *** Test Cases ***
 
 
-# Python
+# Python (Django)
 
 ## Kirjoitettu koodi yleisesti
 
