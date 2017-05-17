@@ -1,9 +1,12 @@
+# Yleistä
+
+Sprintin 1 Scrum masterina toimi Mikko Huuhka
+
 # Tavoitteet
 
-
-| Tehtävä | Toteutunut | Päivämäärä |
+| Tehtävä | Toteutunut | Päivämäärä | Tekijä |
 |----|----|----|----|
-| Vaatimusmäärittely | Kyllä| 14.5 |
-| Projektisuunnitelma | Kyllä | 14.5 |
-| Testisuunnitelma | Kyllä | 14.5 |
-| Scrum backlog | Kyllä | 14.5 |
+| Vaatimusmäärittely | Kyllä| 14.5 | Ryhmä |
+| Projektisuunnitelma | Kyllä | 14.5 | Ryhmä |
+| Testisuunnitelma | Kyllä | 14.5 | Ryhmä |
+| Scrum backlog | Kyllä | 14.5 | Ryhmä |
