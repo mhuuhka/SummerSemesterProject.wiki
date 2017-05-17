@@ -16,9 +16,13 @@ Sprintin 2 scrum masterina toimi Victoria Jelisejeva
 # Palaute sprintistä
 
 ### Mikko Huuhka
+asdasd
 
 ### Victoria Jelisejeva
+asdasd
 
 ### Valtteri Kause
+asdasd
 
 ### Ilkka Simiö
+asdasd
