@@ -7,9 +7,10 @@
 
 # Django
 
-## Koodi yleisesti
+## Kirjoitettu koodi yleisesti
 
-Koodi on kommentoitu englanniksi ja kommentoinnista pitää tulla selvästi esiin mitä ohjelmassa tapahtuu
+* Koodi on kommentoitu englanniksi ja kommentoinnista pitää tulla selvästi esiin mitä ohjelmassa tapahtuu
+* Koodi sisennetään pythonin sääntöjen mukaan
 
 ## Luokat
 
@@ -19,13 +20,20 @@ Koodi on kommentoitu englanniksi ja kommentoinnista pitää tulla selvästi esii
    2. muuttujat
    3. Metodit ja funktiot
 
-## Metodit ja funktiot
+## Funktiot
 
+* Funktiot on nimetty järkevästi
+* Funktioiden sisälle on kommentoitu metodin toiminta
 * Metodit on nimetty järkevästi
-* Metodien sisälle on kommentoitu metodin toiminta
-* Muuttujat on nimetty järkevästi
 
 ## Muuttujat
 
 * käytetään helpostiymmärrettäviä muuttujanimiä
-* Koodi sisennetään pythonin sääntöjen mukaan
+* Käyttämättömiä muuttujia ei ole
+* Muuttujat on nimetty järkevästi
+
+# HTML CSS ja Javascript
+
+* CSS tyylittelyt on tehty erilliseen tiedostoon
+* Javascript koodit on tehty erilliseen tiedostoon
+* Ei käytetä iframeja
