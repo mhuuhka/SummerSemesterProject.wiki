@@ -1,20 +1,15 @@
-# Ikkunoiden ulkoasu ja käyttäytyminen
-
-![etusivu](http://imgur.com/ElUPWtz)
-
-![postaus](http://imgur.com/FdymYDS)
-
-# Ikkunoiden käyttö
-
-# Valikkojen ulkoasu
-
-# Kontrollit
-
 # Testit
+
+## Robot framework
+* Testien globaalit muuttujat on tallennettu resource.robot tiedostoon
+* Testit on lajiteltu erillisiin testitiedostoihin niiden tarkoitusperän mukaan
+* 
 
 # Django
 
 ## Koodi yleisesti
+
+Koodi on kommentoitu englanniksi ja kommentoinnista pitää tulla selvästi esiin mitä ohjelmassa tapahtuu
 
 ## Luokat
 
@@ -28,7 +23,9 @@
 
 * Metodit on nimetty järkevästi
 * Metodien sisälle on kommentoitu metodin toiminta
+* Muuttujat on nimetty järkevästi
 
-käytetään helpostiymmärrettäviä muuttujanimiä
+## Muuttujat
 
-Koodi sisennetään pythonin sääntöjen mukaan
+* käytetään helpostiymmärrettäviä muuttujanimiä
+* Koodi sisennetään pythonin sääntöjen mukaan
