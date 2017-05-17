@@ -9,6 +9,7 @@
    3. *** Variables ***
    4. *** Test Cases ***
 
+---
 
 # Python (Django)
 
@@ -36,6 +37,8 @@
 * käytetään helpostiymmärrettäviä muuttujanimiä
 * Käyttämättömiä muuttujia ei ole
 * Muuttujat on nimetty järkevästi
+
+---
 
 # HTML CSS ja Javascript
 
