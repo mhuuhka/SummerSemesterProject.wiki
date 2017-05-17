@@ -10,6 +10,10 @@
 
 # Kontrollit
 
+# Testit
+
+# Django
+
 Koodi on kommentoitu, funktiot, luokat yms
 
 käytetään helpostiymmärrettäviä muuttujanimiä
