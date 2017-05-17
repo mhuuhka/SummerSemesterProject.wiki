@@ -3,7 +3,12 @@
 ## Robot framework
 * Testien globaalit muuttujat on tallennettu resource.robot tiedostoon
 * Testit on lajiteltu erillisiin testitiedostoihin niiden tarkoitusperän mukaan
-* 
+* Testitiedostojen rakenne on seuraava:
+   1. *** Settings ***
+   2. *** Keywords ***
+   3. *** Variables ***
+   4. *** Test Cases ***
+
 
 # Django
 
