@@ -14,7 +14,20 @@
 
 # Django
 
-Koodi on kommentoitu, funktiot, luokat yms
+## Koodi yleisesti
+
+## Luokat
+
+* Luokat on nimetty järkevästi tai pythonin toimintaperiaatteiden mukaan
+* luokam koodit on järjestelty seuraavasti
+1. Luokan toiminta selitetty kommentein
+2. muuttujat
+3. Metodit ja funktiot
+
+## Metodit ja funktiot
+
+* Metodit on nimetty järkevästi
+* Metodien sisälle on kommentoitu metodin toiminta
 
 käytetään helpostiymmärrettäviä muuttujanimiä
 
