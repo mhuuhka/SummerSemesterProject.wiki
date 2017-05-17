@@ -1,4 +1,4 @@
-# Testit
+# Selenium (Testit)
 
 ## Robot framework
 * Testien globaalit muuttujat on tallennettu resource.robot tiedostoon
