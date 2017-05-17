@@ -1,6 +1,6 @@
 # Yleistä
 
-Sprintin 2 scrum masterina toimi Viki
+Sprintin 2 scrum masterina toimi Victoria Jelisejeva
 
 # Tavoitteet
 
