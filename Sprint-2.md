@@ -14,3 +14,11 @@ Sprintin 2 scrum masterina toimi Victoria Jelisejeva
 | Testiympäristö valmis | - | - | I.S |
 
 # Palaute sprintistä
+
+### Mikko Huuhka
+
+### Victoria Jelisejeva
+
+### Valtteri Kause
+
+### Ilkka Simiö
