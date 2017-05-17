@@ -1,5 +1,6 @@
 # Tavoitteet
 
+
 | Tehtävä | Toteutunut | Päivämäärä |
 |----|----|----|----|
 | Vaatimusmäärittely | Kyllä| 14.5 |
