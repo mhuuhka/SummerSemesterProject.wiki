@@ -12,3 +12,5 @@ Sprintin 2 scrum masterina toimi Victoria Jelisejeva
 | Projektin Pääsivu | - | - | M.H | 
 | Lokaalit kehitysympäristöt valmiit | - | - | M.H , V.K , V.J |
 | Testiympäristö valmis | - | - | I.S |
+
+# Palaute sprintistä
