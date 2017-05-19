@@ -27,7 +27,7 @@ Projektin tavoitteena on oppia ohjelmistokehityksen malleja ja miten ohjelmistoj
 
 ## 1.3 Rajaus ja liittymät
 
-Koska projektin aikataulu on hyvin lyhyt, niin kovin suurta projektia on mahdotonta toteuttaa. Ryhmä on yhdessä keskustellut projektin aiheesta, ja tullut yhteisymmärrykseen projektin laajuudesta.
+Koska projektin aikataulu on hyvin lyhyt, niin kovin suurta projektia on mahdotonta toteuttaa. Ryhmä on yhdessä keskustellut projektin aiheesta, ja tullut yhteisymmärrykseen projektin laajuudesta. Projektissa tarkoituksena on tuottaa ohjelma, jossa on vähintään 4 ominaisuutta.
 
 ## 1.4 Oikeudet
 
@@ -48,7 +48,13 @@ Projektiryhmä koostuu neljästä henkilöstä joilla jokaisella on hyvin erityy
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
-Projektin scrum masterina toimii jokaisessa sprintissä eri ryhmän jäsen kiertävästi.
+Scrummaster viikottain:
+* Viikko 1 : Mikko Huuhka
+* Viikko 2 : Victoria Jelisejeva
+* Viikko 3 : Ilkka Simiö
+* Viikko 4 : Valtteri Kause
+
+Projektin eri roolit jaettuna ryhmän jäsenille :
 
 * Mikko Huuhka vastaa Tietokannoista, sen yhteyksistä ja avustaa Ilkkaa testauksessa
 * Ilkka Simiö vastaa tuotteen kokovaltaisesta testauksesta.
