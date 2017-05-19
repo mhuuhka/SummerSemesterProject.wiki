@@ -13,6 +13,7 @@ Sivustoa käyttävät sen rekisteröityneet käyttäjät ja sivuston ylläpitäj
 * toisten käyttäjien postausten kommenointi
 * Sivuston ylläpitäjillä on samat oikeudet kuin tavallisilla käyttäjillä, jonka lisäksi he voivat poistaa aiheita ja muokata sivustoa.  
   
-## 4.Toteutus ja integrointi  
+## 4.Toteutus ja integrointi    
+Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämiseen tarvitaan toimiva nettiselain.
   
 ## 5.Käyttötapaukset
