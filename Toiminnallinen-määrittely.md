@@ -7,7 +7,11 @@ Tuotteen tarkoitus on toimia Imageboardin ja keskustelufoorumin tapaisena sivust
 Määrittely ja tuote toteutetaan, koska tuote ja sen toiminnallinen määrittely kuuluu Ohjelmistotuotanto ja mallintaminen -kurssin toteutukseen.  
   
 ## 3.Käyttäjät ja ympäristö  
-Sivustoa käyttävät sen rekisteröityneet käyttäjät ja sivuston ylläpitäjät. Sivuston rekisteröityneillä käyttäjillä on esimerkiksi seuraavanlaisia oikeuksia: uuden aiheen luonti, kuvan postaus, toisten käyttäjien postausten kommenointi. Sivuston ylläpitäjillä on samat oikeudet kuin tavallisilla käyttäjillä, jonka lisäksi he voivat poistaa aiheita ja muokata sivustoa.  
+Sivustoa käyttävät sen rekisteröityneet käyttäjät ja sivuston ylläpitäjät. Sivuston rekisteröityneillä käyttäjillä on esimerkiksi seuraavanlaisia oikeuksia: 
+* uuden aiheen luonti
+* kuvan postaus
+* toisten käyttäjien postausten kommenointi
+* Sivuston ylläpitäjillä on samat oikeudet kuin tavallisilla käyttäjillä, jonka lisäksi he voivat poistaa aiheita ja muokata sivustoa.  
   
 ## 4.Toteutus ja integrointi  
   
