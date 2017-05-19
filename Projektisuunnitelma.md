@@ -99,6 +99,7 @@ Riskienhallinta suunnitelma on esitelty alla:
 | 2 | Ryhmän jäsen sairastuu vakavasti | 5 | Ryhmän muiden jäsenien työmäärä kasvaa | Ryhmän jokainen jäsen ottaa vastuuta enemmän |
 | 3 | pythonanywhere.com menee nurin | 5 | Projektin sivustoon ei saada yhteyttä | Vaihdetaan palvelin toisaalle |
 | 4 | Työtä tulee lisää | 2 | Opettaja antaa lisähommia | Muutetaan aikataulusuunnitelmaa |
+| 5 | Projekti on liian vaativa | 2 | Työ ei edisty | Muutetaan projektin toteutusta |
 
 ## 4.5 Katselmointikäytäntö
 
