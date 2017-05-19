@@ -94,7 +94,7 @@ Jokainen sprintti on hyväksytysti läpäisty kun kaikki sen sprintin ominaisuud
 
 ## 4.3 Dokumentointi
 
-Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklog löytyy trellosta, linkki trelloon on wikin etusivulla.
+Dokumentointi löytyy Githubin wiki sivuilta, linkit lueteltuna alla : 
 
 * [Vaatimusmäärittely](https://github.com/mhuuhka/SummerSemesterProject/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 * [Toiminnallinen määrittely](https://github.com/mhuuhka/SummerSemesterProject/wiki/Toiminnallinen-m%C3%A4%C3%A4rittely)
