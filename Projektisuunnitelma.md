@@ -53,6 +53,7 @@ Scrummaster viikottain:
 * Viikko 2 : Victoria Jelisejeva
 * Viikko 3 : Ilkka Simiö
 * Viikko 4 : Valtteri Kause
+* Viikko 5 : Ei päätetty
 
 Projektin eri roolit jaettuna ryhmän jäsenille :
 
