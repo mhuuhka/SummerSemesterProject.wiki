@@ -1,8 +1,3 @@
-
-## Dokumentin versio
-
-0.9
-
 ## Materiaalin luokittelu
 Materiaali on luokiteltu julkiseksi.
 
