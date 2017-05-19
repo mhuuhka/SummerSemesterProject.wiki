@@ -55,7 +55,7 @@ Software:
 * Sqlite3, muistinvarainen tietokanta lokaaliin ajoon
 * Git, Versionhallinta ja helpottamaan ryhmätyöskentelyä
 * Robot framework, automatisoituun testaamiseen
-* 
+* Jenkins, testien automatisointiin
 
 Hardware:
 * sumsem.pythonanywhere.com palvelimena
