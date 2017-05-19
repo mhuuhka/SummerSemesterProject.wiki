@@ -97,7 +97,8 @@ Riskienhallinta suunnitelma on esitelty alla:
 |----|----|----|----|----|
 | 1 | Aikataulut menee pieleen | 3 | Edellisen sprintin työt venyvät nykyiselle sprintille | Tiimi yrittää kiriä aikataulua kiinni tekemällä enemmän tunteja | 
 | 2 | Ryhmän jäsen sairastuu vakavasti | 5 | Ryhmän muiden jäsenien työmäärä kasvaa | Ryhmän jokainen jäsen ottaa vastuuta enemmän |
-| 3 | asd | 3 | blabla| asdasd |
+| 3 | pythonanywhere.com menee nurin | 5 | Projektin sivustoon ei saada yhteyttä | Vaihdetaan palvelin toisaalle |
+| 4 | Työtä tulee lisää | 2 | Opettaja antaa lisähommia | Muutetaan aikataulusuunnitelmaa |
 
 ## 4.5 Katselmointikäytäntö
 
