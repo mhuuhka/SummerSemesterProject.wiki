@@ -96,6 +96,8 @@ Riskienhallinta suunnitelma on esitelty alla:
 | Numero | Nimike | Vakavuus ( 1 - 5) | Indikaattorit | Korjausmetodit |
 |----|----|----|----|----|
 | 1 | Aikataulut menee pieleen | 3 | Edellisen sprintin työt venyvät nykyiselle sprintille | Tiimi yrittää kiriä aikataulua kiinni tekemällä enemmän tunteja | 
+| 2 | Ryhmän jäsen sairastuu vakavasti | 5 | Ryhmän muiden jäsenien työmäärä kasvaa | Ryhmän jokainen jäsen ottaa vastuuta enemmän |
+| 3 | asd | 3 | blabla| asdasd |
 
 ## 4.5 Katselmointikäytäntö
 
