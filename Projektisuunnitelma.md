@@ -102,7 +102,12 @@ Riskienhallinta suunnitelma on esitelty alla:
 | 5 | Projekti on liian vaativa | 2 | Työ ei edisty | Muutetaan projektin toteutusta |
 | 6 | Ryhmän jäsen ottaa liikaa hommia itselleen | 1 | Yhden aikataulu kuormittuu, muilla ei töitä | Jaetaan työ tasaisemmin |
 
-vakavuus asteikolla 1 - 5, 1 tarkoittaa ei hätää, ja 5 tarkoittaa kriittistä riskiä.
+vakavuus asteikolla 1 - 5
+1. ei välitöntä riskiä
+2. lievä riski, korjaustoimenpiteistä keskusteltava
+3. Kohtalainen riski, korjaustoimenpiteet suoritettava pikimiten
+4. Suuri riski, Korjaustoimenpiteistä pidettävä pikainen palaveri
+5. Kriittinen riski, korjaustoimenpide suoritettava välittömästi
 ## 4.5 Katselmointikäytäntö
 
 Kurssin sisältöön kuuluu välitapaaminen opettajan kanssa skypen avulla. Lisäksi toteutus katselmoidaan vielä projektin loppupuolella.
