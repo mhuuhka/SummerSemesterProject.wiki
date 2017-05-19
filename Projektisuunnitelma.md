@@ -96,6 +96,12 @@ Jokainen sprintti on hyväksytysti läpäisty kun kaikki sen sprintin ominaisuud
 
 Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklog löytyy trellosta, linkki trelloon on wikin etusivulla.
 
+* [Vaatimusmäärittely](https://github.com/mhuuhka/SummerSemesterProject/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [Toiminnallinen määrittely](https://github.com/mhuuhka/SummerSemesterProject/wiki/Toiminnallinen-m%C3%A4%C3%A4rittely)
+* [Tyyliopas](https://github.com/mhuuhka/SummerSemesterProject/wiki/Tyyliopas)
+* [Testisuunnitelma](https://github.com/mhuuhka/SummerSemesterProject/wiki/Testisuunnitelma)
+* Scrum backlog 
+
 ## 4.4 Riskien hallinta
 
 Riskienhallinta suunnitelma on esitelty alla:
