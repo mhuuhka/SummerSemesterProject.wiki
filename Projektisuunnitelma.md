@@ -100,7 +100,7 @@ Dokumentointi löytyy Githubin wiki sivuilta. Scrumbacklog löytyy trellosta, li
 * [Toiminnallinen määrittely](https://github.com/mhuuhka/SummerSemesterProject/wiki/Toiminnallinen-m%C3%A4%C3%A4rittely)
 * [Tyyliopas](https://github.com/mhuuhka/SummerSemesterProject/wiki/Tyyliopas)
 * [Testisuunnitelma](https://github.com/mhuuhka/SummerSemesterProject/wiki/Testisuunnitelma)
-* Scrum backlog 
+* [Scrum backlog](https://trello.com/b/gXIJX5I4/sprint1)
 
 ## 4.4 Riskien hallinta
 
