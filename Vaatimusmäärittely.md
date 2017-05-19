@@ -3,7 +3,7 @@
 
 0.9
 
-## Materiaalen luokittelu
+## Materiaalin luokittelu
 Materiaali on luokiteltu julkiseksi.
 
 ## Oikeudet
