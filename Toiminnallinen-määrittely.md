@@ -17,3 +17,9 @@ Sivustoa käyttävät sen rekisteröityneet käyttäjät ja sivuston ylläpitäj
 Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämiseen tarvitaan toimiva nettiselain.
   
 ## 5.Käyttötapaukset
+
+```xml
+<myxml>
+   <someElement />  
+</myxml>
+```
