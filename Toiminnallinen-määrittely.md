@@ -23,4 +23,7 @@ Use cases:![](http://i.imgur.com/EYKyz06.png)
 
 Käyttötapauskaavio:  
 
-![](http://i.imgur.com/jIEhL1a.png)
+![](http://i.imgur.com/jIEhL1a.png)  
+
+Luokkakaavio
+![](http://i.imgur.com/abnid0c.png)
