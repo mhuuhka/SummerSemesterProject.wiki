@@ -16,6 +16,10 @@ Sivustoa käyttävät sen rekisteröityneet käyttäjät ja sivuston ylläpitäj
 ## 4.Toteutus ja integrointi    
 Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämiseen tarvitaan toimiva nettiselain.
   
-## 5.Käyttötapaukset
+## 5.Käyttötapaukset  
+
+[](http://imgur.com/a/g5ihl)
+
+
 
 Tähän tulee .png use case
