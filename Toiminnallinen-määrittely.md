@@ -20,6 +20,6 @@ Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämi
 
 
 
-![](http://imgur.com/a/g5ihl)
+![](http://imgur.com/jIEhL1a)
 
 Tähän tulee .png use case
