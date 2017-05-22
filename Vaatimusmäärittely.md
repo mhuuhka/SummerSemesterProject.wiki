@@ -93,6 +93,10 @@ pythonanywhere.com palvelin kestää pientä kävijämäärää.
 
 * Käyttäjän salasana on tarpeeksi vahva, jotta sitä ei voi arvata
 
+* Käyttäjä pystyy lisäämään langan suosikkeihin myöhempää seuraamista varten
+
+* Käyttäjä voi lisätä kuvia omalta koneeltaan.
+
 ## Ei toiminnalliset vaatimukset
  *  Siirettävyys(portability), valmis tuote on alustariippumaton.  
  *  Tietoturva, Käyttäjät yksilöidään käyttäjätunnuksella ja salasanalla.  
