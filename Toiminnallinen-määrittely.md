@@ -18,5 +18,5 @@ Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämi
   
 ## 5.Käyttötapaukset  
 
-
+Käyttötapauskaavio: 
 ![](http://i.imgur.com/jIEhL1a.png)
