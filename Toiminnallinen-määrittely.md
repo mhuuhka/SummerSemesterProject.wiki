@@ -18,5 +18,5 @@ Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämi
   
 ## 5.Käyttötapaukset  
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/g5ihl"><a href="//imgur.com/g5ihl"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-Tähän tulee .png use case
+
+![](http://i.imgur.com/jIEhL1a.png)
