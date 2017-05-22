@@ -18,8 +18,8 @@ Sivusto tulee pyörimään erillisellä internetserverillä. Sivuston käyttämi
   
 ## 5.Käyttötapaukset  
 
-[](http://imgur.com/a/g5ihl)
 
 
+![](http://imgur.com/a/g5ihl)
 
 Tähän tulee .png use case
