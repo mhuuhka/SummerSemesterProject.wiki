@@ -133,4 +133,43 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework käyttää tekstikenttää
 
-**Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.  
+**Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
+  
+### Feature 7. Kuvien upottaminen tekstiin.
+
+**Case:** Käyttäjä voi upottaa kuvia tekstin joukkoon.
+
+**Automatisoitu:** Kyllä.
+
+**Tarvittavat testityökalut:** Robotframework, Selenium2Library
+
+**Esivaatimukset:** Palvelin päällä, ohjelmistot ja laitteet päivitetyt ja toiminnassa.
+
+**Test stepit:**
+1. Robotframework menee sivustolle.
+2. Robotframework kirjautuu sisälle toimivalla käyttäjätunnuksella ja salasanalla.
+3. Robotframework upottaa kuvan tekstin sekaan.
+
+**Testaus:** Robotframework upottaa kuvan tekstin sekaan.
+
+**Odotettu lopputulos:** Hyväksytty, jos kuvan upotus onnistuu.
+
+### Feature 7. Lankojen suosikkeihin lisäämisen mahdollisuus.
+
+**Case:** Käyttäjä voi merkitä lankoja suosikeiksi.
+
+**Automatisoitu:**
+
+**Tarvittavat testityökalut:** Robotframework, Selenium2Library.
+
+**Esivaatimukset:** Palvelin päällä, ohjelmistot ja laitteet päivitetyt ja tominnassa.
+
+**Test stepit:**
+1.Robotframework navigoi sivustolle.
+2. Robotframework kirjautuu sivustolle käyttäjätunuksella ja salasanalla.
+3. Robotframework merkkaa langan suosikiksi.
+
+**Testaus:* Robotframework merkkaa langan suosikiksi.
+
+**Odotettu looputulos:** Hyväksytty, jos langan merkkaaminen suosikiksi onnistuu. 
+
