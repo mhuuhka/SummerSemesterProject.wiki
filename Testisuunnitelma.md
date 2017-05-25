@@ -169,7 +169,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 2. Robotframework kirjautuu sivustolle käyttäjätunuksella ja salasanalla.
 3. Robotframework merkkaa langan suosikiksi.
 
-**Testaus:* Robotframework merkkaa langan suosikiksi.
+**Testaus:** Robotframework merkkaa langan suosikiksi.
 
 **Odotettu loputulos:** Hyväksytty, jos langan merkkaaminen suosikiksi onnistuu. 
 
