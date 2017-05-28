@@ -1,4 +1,4 @@
-# 1.Johdatus  
+# 1. Johdatus  
 Projektin lähtökohtana on tuottaa ns. Imageboard, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien välillä.
   
 ## Materiaalin luokittelu  
@@ -20,10 +20,10 @@ Tuotteesta tehdään yksinkertainen, helposti ylläpidettävä ja salasanalla su
 
 pythonanywhere.com palvelin kestää pientä kävijämäärää.  
   
-# 2.Vaatimusmäärittelyn tarkoitus  
+# 2. Vaatimusmäärittelyn tarkoitus  
 Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännöt ja mallintaminen kurssia.  
 
-# 3.User Stories
+# 3. User Stories
 
 * Käyttäjänä voin kirjautua palveluun, jotta palvelussa tekemäni muutokset tallentuvat tililleni
 
@@ -41,7 +41,7 @@ Tämä vaatimusmäärittely on kirjoitettu osana Ohjelmistotuotannon käytännö
 
 * Käyttäjä voi lisätä kuvia omalta koneeltaan.
 
-# 4.Ei toiminnalliset vaatimukset
+# 4. Ei toiminnalliset vaatimukset
  *  Siirettävyys(portability), valmis tuote on alustariippumaton.  
  *  Tietoturva, Käyttäjät yksilöidään käyttäjätunnuksella ja salasanalla.  
  * Ohjelmiston testaaminen.  
