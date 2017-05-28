@@ -1,22 +1,22 @@
 # 1. Johdatus  
 Projektin lähtökohtana on tuottaa ns. Imageboard, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien välillä.
   
-## Materiaalin luokittelu  
+## 1.1 Materiaalin luokittelu  
 Materiaali on luokiteltu julkiseksi.  
 
-## Oikeudet
+## 1.2 Oikeudet
 Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.  
 
-## Laitevaatimukset
+## 1.3 Laitevaatimukset
 
 Varsinaisia vaatimuksia laitteille ei ole.
 
-## Saavutettavuus, Ylläpidettävyys ja Turvallisuus  
+## 1.4 Saavutettavuus, Ylläpidettävyys ja Turvallisuus  
 
 Tuotteesta tehdään yksinkertainen, helposti ylläpidettävä ja salasanalla suojattu ympäristö käyttäjille.
 
 
-## Kuormitus ja Operointi
+## 1.5 Kuormitus ja Operointi
 
 pythonanywhere.com palvelin kestää pientä kävijämäärää.  
   
