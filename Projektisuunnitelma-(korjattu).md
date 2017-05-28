@@ -1,9 +1,7 @@
 
 # 1 Johdanto
 
-Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia. Projekti toteutetaan etänä, koska kukin projektin jäsenistä asuu eri paikkakunnilla.
-
-Projektina toteutetaan Django frameworkilla tuotettu sivusto, jonne voidaan vapaasti luoda otsikoita joiden alle voidaan luoda vapaata keskustelua. Aiheet ja keskustelut tallentuvat tietokantaan, josta tieto sitten tarvittaessa haetaan. Ohjelman kehityksessä käytettäviä ohjelmointikieliä ovat Python ja HTML.
+Tämä projekti on tehty osana Ohjelmistuotannon käytännöt ja mallintaminen kurssia. Projektina toteutetaan Django frameworkilla tuotettu sivusto, jonne voidaan vapaasti luoda otsikoita joiden alle voidaan luoda vapaata keskustelua. Aiheet ja keskustelut tallentuvat tietokantaan, josta tieto sitten tarvittaessa haetaan. Ohjelman kehityksessä käytettäviä ohjelmointikieliä ovat Python ja HTML.
 
 Kehityksen ohessa tuotteelle luodaan regressio/exploratiivinen testaus Robot frameworkin ja selenium2libraryn avulla. 
 
@@ -13,13 +11,7 @@ Projektia toteuttamassa on seuraavat henkilöt:
 * Mikko Huuhka
 * Valtteri Kause
 * Ilkka Sirniö
-* Victoria Jelisejeva
-
-Mikko Huuhka on neljännen vuoden ohjelmistotekniikan opiskelija.  
-Valtteri Kause on toisen vuoden tietojenkäsittelyn tradenomiopiskelija.   
-Ilkka Sirniö on ensimmäisen vuoden tietojenkäsittelyn opiskelija.  
-Victoria Jelisejeva on ensimmäisen vuoden tietojenkäsittelyn opiskelija.
-
+* Victoria Jelisejeva  
 
 ## 1.2 Tavoitteet ja tehtävät
 
@@ -62,8 +54,6 @@ Projektin eri roolit jaettuna ryhmän jäsenille :
 * Valtteri Kause vastaa Ohjelmankehityksestä ja sivustojen tyylittelystä
 * Victoria Jelisejeva vastaa Ohjelmistokehityksestä ja sivuston tyylittelystä
 
-Päätöksen teossa toimitaan niin että jokainen esittää mielipiteensä ja toivotaan että päästään yhteisymmärrykseen. Mikäli erimielisyyksiä esiintyy, Scrum master päättää miten toimitaan.
-
 # 3. Projektin ajalliset tavoitteet
 	
 |Sprint|Aika| suunniteltu tavoite| toteutunut |
@@ -72,13 +62,7 @@ Päätöksen teossa toimitaan niin että jokainen esittää mielipiteensä ja to
 | Sprint 2 | 15.5 - 21.5 | Toiminnallinen määrittely, Tyyliopas, Toteutus | - |
 | Sprint 3 | 22.5 - 28.5 | Toteutus, välitapaaminen opettajan kanssa | - |
 | Sprint 4 | 29.5 - 4.6 | Toteutus valmis, testausten viimeistely | - |
-| Sprint 5 | 5.6 - 8.6 | Loppuraportti, Loppuesittely | - |
-
-
-## 3.1 Osittaminen ja vaiheistus
-
-Projekti on jaettu viiteen sprinttiin. jokainen sprintti on ajaltaan viikon mittainen, ja tuotokseen lisätään ominaisuuksia toisen ja neljännen sprintin aikana. Emsimmäisellä sprintillä tavoitteena on valmistella projekti, pystyttää tuoteympäristö ja ottaa käyttöön tarvittavat työvälineet kehittämiseen ja testaukseen.
-
+| Sprint 5 | 5.6 - 8.6 | Loppuraportti, Loppuesittely | - |  
 
 # 4. Laadunvarmistus
 
@@ -123,16 +107,7 @@ vakavuus asteikolla 1 - 5
 5. Kriittinen riski, korjaustoimenpide suoritettava välittömästi
 ## 4.5 Katselmointikäytäntö
 
-Kurssin sisältöön kuuluu välitapaaminen opettajan kanssa skypen avulla. Lisäksi toteutus katselmoidaan vielä projektin loppupuolella.
-
-## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
-
-* [Vaatimusmäärittely](https://github.com/H8816/SummerSemesterProject/wiki/Vaatimusm%C3%A4%C3%A4rittely)
-* [Testisuunnitelma](https://github.com/H8816/SummerSemesterProject/wiki/Testisuunnitelma)
-
-## 4.7 Projektin keskeyttämiskriteerit
-
-Mikäli kolme viidestä projektiryhmän jäsenestä keskeyttää kurssin, on projekti kirjaimellisesti keskeytetty.
+Kurssin sisältöön kuuluu välitapaaminen opettajan kanssa skypen avulla. Lisäksi toteutus katselmoidaan vielä projektin loppupuolella.  
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
@@ -153,7 +128,7 @@ Projektin lähdekoodi ja dokumentaatio jätetään githubiin, josta sitä voi jo
 
 ## 6.3 Projektin virallinen päättäminen
 
-Projektin viralliseksi päättymisajaksi on sovitty 8.6.2017, jolloin kurssi päättyy. 
+Projektin viralliseksi päättymisajaksi on sovittu 8.6.2017, jolloin kurssi päättyy. 
 
 ## 6.4 Lopetustilaisuus
 
