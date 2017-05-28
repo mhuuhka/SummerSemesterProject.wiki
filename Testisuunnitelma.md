@@ -1,8 +1,4 @@
-# Testaussuunnitelma
-
-## Johdanto
-
-Testattavan tuotteena on imageboard, jonka on valmistanut projektiryhmä johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.
+# Testaussuunnitelma  
 
 ## Projektin esittely
 
