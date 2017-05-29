@@ -1,6 +1,6 @@
 # Yleistä
 
-Sprintin 2 scrum masterina toimi ...
+Sprintin 2 scrum masterina toimi Valtteri Kause
 
 # Tavoitteet
 
