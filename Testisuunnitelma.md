@@ -31,7 +31,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Haluttu lopputulos:** Tunnusten luominen onnistuu  
 
-**Testi: Hyväksytty.**
+
 
   
 
@@ -55,7 +55,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät. 
 
-**Testi: Hyväksytty.** 
+
   
 ### Feature 3. Salasanan vahvuus  
    
@@ -76,7 +76,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä  
 
-**Testi:Hyväksytty.** 
+
 
 ### Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella
 
@@ -98,7 +98,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu. 
 
-**Testi:Hyväksytty** 
+
  
 ### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta
 
@@ -121,7 +121,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää. 
 
-**Testi:Hyväksytty.** 
+
   
 ### Feature 6. käyttäjä voi kommentoida muiden postauksia
 
@@ -142,7 +142,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
 
-**Testi:Hyväksytty.**
+
   
 ### Feature 7. Kuvien upottaminen tekstiin.
 
@@ -163,7 +163,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos kuvan upotus onnistuu.
 
-**Testi:Hyväksytty.**
+
 
 ### Feature 8. Lankojen suosikkeihin lisäämisen mahdollisuus.
 
@@ -184,5 +184,5 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu loputulos:** Hyväksytty, jos langan merkkaaminen suosikiksi onnistuu. 
 
-**Testi:Hyväksytty.**
+
 
