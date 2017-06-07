@@ -74,7 +74,9 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework yrittää arvata salasanaa.   
 
-**Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä   
+**Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä  
+
+**Testi:Hyväksytty.** 
 
 ### Feature 4. Käyttäjä ei voi rekisteröityä olemassa olevalla käyttäjätunnuksella
 
@@ -94,7 +96,9 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
 
-**Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu.  
+**Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu. 
+
+**Testi:hyväksytty** 
  
 ### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta
 
@@ -115,7 +119,9 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** robotframework käyttää tekstikenttää
 
-**Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää.  
+**Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää. 
+
+**Testi:Hyväsytty.** 
   
 ### Feature 6. käyttäjä voi kommentoida muiden postauksia
 
@@ -135,6 +141,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 **Testaus:** Robotframework käyttää tekstikenttää
 
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
+
+**Testi:Hyväsytty.**
   
 ### Feature 7. Kuvien upottaminen tekstiin.
 
@@ -155,6 +163,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos kuvan upotus onnistuu.
 
+**Testi:Hyväksytty.**
+
 ### Feature 7. Lankojen suosikkeihin lisäämisen mahdollisuus.
 
 **Case:** Käyttäjä voi merkitä lankoja suosikeiksi.
@@ -173,4 +183,6 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 **Testaus:** Robotframework merkkaa langan suosikiksi.
 
 **Odotettu loputulos:** Hyväksytty, jos langan merkkaaminen suosikiksi onnistuu. 
+
+**Testi:Hyväksytty.**
 
