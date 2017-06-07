@@ -55,7 +55,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät. 
 
-**Testi: hyväksytty.** 
+**Testi: Hyväksytty.** 
   
 ### Feature 3. Salasanan vahvuus  
    
@@ -98,7 +98,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu. 
 
-**Testi:hyväksytty** 
+**Testi:Hyväksytty** 
  
 ### feature 5. Käyttäjä voi aloittaa aiheen ja nähdä muiden mielipiteet aiheesta
 
@@ -121,7 +121,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää. 
 
-**Testi:Hyväsytty.** 
+**Testi:Hyväksytty.** 
   
 ### Feature 6. käyttäjä voi kommentoida muiden postauksia
 
@@ -142,7 +142,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
 
-**Testi:Hyväsytty.**
+**Testi:Hyväksytty.**
   
 ### Feature 7. Kuvien upottaminen tekstiin.
 
