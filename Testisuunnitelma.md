@@ -29,7 +29,10 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework luo tunnukset ja testaa pystyykö käyttäjä kirjautumaan sivulle
 
-**Haluttu lopputulos:** Tunnusten luominen onnistuu
+**Haluttu lopputulos:** Tunnusten luominen onnistuu  
+
+** Testi: Hyväksytty.
+
   
 
 ### Feature 2. Kirjautunut käyttäjä voi tarkistaa postausten määrän
