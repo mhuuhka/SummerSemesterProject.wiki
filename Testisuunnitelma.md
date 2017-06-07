@@ -165,7 +165,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testi:Hyväksytty.**
 
-### Feature 7. Lankojen suosikkeihin lisäämisen mahdollisuus.
+### Feature 8. Lankojen suosikkeihin lisäämisen mahdollisuus.
 
 **Case:** Käyttäjä voi merkitä lankoja suosikeiksi.
 
