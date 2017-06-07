@@ -12,17 +12,3 @@ Sprintin 2 scrum masterina toimi Victoria Jelisejeva
 | Projektin Pääsivu | Kyllä | 18.5 | M.H | 
 | Lokaalit kehitysympäristöt valmiit | Kyllä | 18.5 | M.H , V.K , V.J |
 | Testiympäristö valmis | Kyllä | 18.5 | I.S |
-
-# Palaute sprintistä
-
-### Mikko Huuhka
-asdasd
-
-### Victoria Jelisejeva
-asdasd
-
-### Valtteri Kause
-asdasd
-
-### Ilkka Sirniö
-asdasd
