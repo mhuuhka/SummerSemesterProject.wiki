@@ -28,12 +28,12 @@ Projekti toteutettiin noudattaen Scrum -projektinhallintamenetelmän periaatteit
 
 # 3. Projektin menestys  
   
-Projektin tavoitteet saavutettiin. Projektin onnistumiseen vaikuttavia asioita olivat perusteellinen projektisuunnutelma ja Scrum -menetelmän käyttö. Tulevaisuudessa esimerkiksi Scrum on projektinhallinta menetelmä, jota voi käyttää muissa projekteissa.  
+Projektin onnistumiseen vaikuttavia asioita olivat perusteellinen projektisuunnutelma ja Scrum -menetelmän käyttö. Tulevaisuudessa esimerkiksi Scrum on projektinhallinta menetelmä, jota voi käyttää muissa projekteissa.  
   
 Projektin aikana ongelmatilanteen aiheutti laitevaurio. Erään ryhmän jäsenen kannettava tietokone vahingoittui niin, ettei siitä voinut saada projektiin tarkoitettua materiaalia.  
   
 # 4. Parannuksia tulevaisuudessa  
   
-Projektin onnistumisen ja mielekkyyden kannalta yksi parannusidea on varmuuskopioiden aktiivinen luonti, jotta voitaisiin välttää esimerkiksi laitevauriosta aiheutuvia ongelmia.
+Projektin onnistumisen ja mielekkyyden kannalta yksi parannusidea on varmuuskopioiden aktiivinen luonti, jotta voitaisiin välttää esimerkiksi laitevauriosta aiheutuvia vahinkoja.
 
 
