@@ -33,7 +33,7 @@ Projektin tavoitteet saavutettiin. Projektin onnistumiseen vaikuttavia asioita o
 Projektin aikana ongelmatilanteen aiheutti laitevaurio. Erään ryhmän jäsenen kannettava tietokone vahingoittui niin, ettei siitä voinut saada projektiin tarkoitettua materiaalia.  
   
 # 4. Parannuksia tulevaisuudessa  
-
-<Are there any improvement ideas for the future (e.g. project process, project management, project resourcing, used tools/environments etc.)? >
+  
+Projektin onnistumisen ja mielekkyyden kannalta yksi parannusidea on varmuuskopioiden aktiivinen luonti, jotta voitaisiin välttää esimerkiksi laitevauriosta aiheutuvia ongelmia.
 
 
