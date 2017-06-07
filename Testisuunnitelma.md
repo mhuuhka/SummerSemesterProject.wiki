@@ -31,7 +31,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Haluttu lopputulos:** Tunnusten luominen onnistuu  
 
-** Testi: Hyväksytty. **
+** Testi: Hyväksytty.**
 
   
 
