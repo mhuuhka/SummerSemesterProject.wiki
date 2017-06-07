@@ -1,23 +1,11 @@
 # Yleistä
 
-Sprintin 2 scrum masterina toimi ...
+Sprintin 2 scrum masterina toimi Ilkka Sirniö.  
+Ohjelmaa ei pystytty tekemään loppuun laitevaurion vuoksi.
 
 # Tavoitteet
 
 | Tehtävä | Toteutunut | Päivämäärä | Tekijä |
-|----|----|----|----|
-
-
-# Palaute sprintistä
-
-### Mikko Huuhka
-asdasd
-
-### Victoria Jelisejeva
-asdasd
-
-### Valtteri Kause
-asdasd
-
-### Ilkka Simiö
-asdasd
+|----|----|----|----|  
+|Palautteen mukaan korjatut dokumentit|Kyllä|4.6|Ryhmä|  
+|Valmis ohjelma|Ei|4.6|Ryhmä|
