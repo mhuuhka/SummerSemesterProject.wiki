@@ -53,7 +53,9 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework kirjautuu palveluun ja tarkistaa postaukset.  
 
-**Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät.  
+**Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät. 
+
+**Testi: hyväksytty.** 
   
 ### Feature 3. Salasanan vahvuus  
    
