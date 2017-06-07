@@ -1,6 +1,6 @@
 # Yleistä
 
-Sprintin 2 scrum masterina toimi Ilkka Sirniö.  
+Sprintin 4 scrum masterina toimi Ilkka Sirniö.  
 Ohjelmaa ei pystytty tekemään loppuun laitevaurion vuoksi.
 
 # Tavoitteet
