@@ -28,7 +28,7 @@ Projektin dokumentaatiota tai lähdekoodia ei saa käyttää kursseilla esimerkk
 Oikeudet muutoksiin seuraavilla henkilöillä:
 * Mikko Huuhka
 * Valtteri Kause
-* Ilkka Simiö
+* Ilkka Sirniö
 * Victoria Jelisejeva
 
 
