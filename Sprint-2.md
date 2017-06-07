@@ -24,5 +24,5 @@ asdasd
 ### Valtteri Kause
 asdasd
 
-### Ilkka Simiö
+### Ilkka Sirniö
 asdasd
