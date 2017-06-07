@@ -3,21 +3,21 @@
 # 1. Johdanto  
 
 ## 1.1 Johdanto ja projektin laajuus  
-
-<Describe here, what was the project about, to whom it was done and why was the project started in the first place (e.g. what was the original problem the customer wanted to get solved).>  
+  
+Tämä projekti toteutettiin osana Ohjelmistotuotanto ja mallintaminen -kurssia. Projektin idea oli luoda Imageboardin ja keskustelufoorumin tapainen sivusto, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien kanssa. Projektia olivat toteuttamassa Mikko Huuhka, Valtteri Kause, Ilkka Sirniö ja Victoria Jelisejeva.  
 
 ## 1.2 Projektin tavoite ja lopputulos  
-
-<Describe here what was implemented, what kind of solution met the customer’s requirements and were all the project’s goals met.>  
+  
+Projekti toteutettiin Django frameworkilla ja ohjelman kehityksessä käytettäviä ohjelmointikieliä olivat Python sekä HTML. Projektin tavoitteet toteutuivat.  
 
 # 2. Projektinhallinta  
 
 ## 2.1 Projektiorganisaatio  
 
-Project’s customer:
-Project group:
-Original schedule:
-Established schedule:  
+Projektin asiakas: Sanna Määttä
+Projektiryhmä: Mikko Huuhka, Valtteri Kause, Ilkka Sirniö, Victoria Jelisejeva
+Original schedule: 02.05.2017-08.06.2017
+Established schedule: 02.05.2017-08.06.2017
 
 ## 2.2 Projektinhallinta  
 
@@ -38,6 +38,5 @@ Established schedule:
 # 4. Parannuksia tulevaisuudessa  
 
 <Are there any improvement ideas for the future (e.g. project process, project management, project resourcing, used tools/environments etc.)? >
-
 
 
