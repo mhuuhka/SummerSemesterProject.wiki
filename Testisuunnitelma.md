@@ -57,6 +57,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** hyväksytty, jos kirjautuminen onnistuu ja postaukset näkyvät. 
 
+**Testi:Hyväksytty.**
+
 
   
 ### Feature 3. Salasanan vahvuus  
@@ -76,7 +78,9 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Testaus:** Robotframework yrittää arvata salasanaa.   
 
-**Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä  
+**Odotettu lopputulos:** Hyväksytty, jos salasana on pitävä.
+
+**Testi: Hyväksytty.**  
 
 
 
@@ -99,6 +103,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 **Testaus:** Robotframework yrittää luoda jo olemassa olevat käyttäjätunnukset
 
 **Odotettu lopputulos:** Hyväksytty, jos jo olemassaolevien tunnusten rekisteröinti ei onnistu. 
+
+**Testi: Hyväksytty.**
 
 
  
@@ -123,6 +129,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos Robotframework pystyy käyttämään tekstikenttää. 
 
+**Testi: Hyväksytty.**
+
 
   
 ### Feature 6. käyttäjä voi kommentoida muiden postauksia
@@ -143,6 +151,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 **Testaus:** Robotframework käyttää tekstikenttää
 
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
+
+Testi: Hyväksytty.**
 
 
   
@@ -165,6 +175,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos kuvan upotus onnistuu.
 
+**Testi: Hyväksytty.**
+
 
 
 ### Feature 8. Lankojen suosikkeihin lisäämisen mahdollisuus.
@@ -185,6 +197,8 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 **Testaus:** Robotframework merkkaa langan suosikiksi.
 
 **Odotettu loputulos:** Hyväksytty, jos langan merkkaaminen suosikiksi onnistuu. 
+
+**Testi: Hyväksytty.**
 
 
 
