@@ -152,7 +152,7 @@ Projektin testaamiseen käytetään Amd 64 arkkitehtuurin perustuvaa laitteistoa
 
 **Odotettu lopputulos:** Hyväksytty, jos tekstikentän käyttäminen onnistuu.
 
-Testi: Hyväksytty.**
+**Testi: Hyväksytty.**
 
 
   
