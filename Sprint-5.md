@@ -6,6 +6,6 @@ Sprintin 5 scrum masterina toimi Ilkka Sirniö.
 
 | Tehtävä | Toteutunut | Päivämäärä | Tekijä |  
 |----|----|----|----|  
-|Valmis ohjelma|----|----|----|  
-|Loppuraportti|----|----|----|  
-|Video|----|----|----|
+|Valmis ohjelma|Kyllä|15.06|M.H|  
+|Loppuraportti|Kyllä|15.06|V.J|  
+|Video|Kyllä|15.06|V.K|
