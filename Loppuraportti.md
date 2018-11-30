@@ -4,7 +4,7 @@
 
 ## 1.1 Johdanto ja projektin laajuus  
   
-Tämä projekti toteutettiin osana Ohjelmistotuotanto ja mallintaminen -kurssia. Projektin idea oli luoda Imageboardin ja keskustelufoorumin tapainen sivusto, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien kanssa. Projektia olivat toteuttamassa Mikko Huuhka, Valtteri Kause, Ilkka Sirniö ja Victoria Jelisejeva.  
+Tämä projekti toteutettiin osana Ohjelmistotuotanto ja mallintaminen -kurssia. Projektin idea oli luoda Imageboardin ja keskustelufoorumin tapainen sivusto, johon käyttäjä voi postata ja vaihtaa ajatuksia muiden rekisteröityjen käyttäjien kanssa. Projektia olivat toteuttamassa Mikko Huuhka, Valtteri Kause, Ilkka Sirniö.
 
 ## 1.2 Projektin tavoite ja lopputulos  
   
@@ -16,7 +16,7 @@ Projekti toteutettiin Django frameworkilla ja ohjelman kehityksessä käytettäv
 
 Projektin asiakas: Sanna Määttä  
 
-Projektiryhmä: Mikko Huuhka, Valtteri Kause, Ilkka Sirniö, Victoria Jelisejeva  
+Projektiryhmä: Mikko Huuhka, Valtteri Kause, Ilkka Sirniö
 
 Original schedule: 02.05.2017-08.06.2017  
 
