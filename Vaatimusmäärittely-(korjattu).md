@@ -5,7 +5,7 @@ Projektin lähtökohtana on tuottaa ns. Imageboard, johon käyttäjä voi postat
 Materiaali on luokiteltu julkiseksi.  
 
 ## 1.2 Oikeudet
-Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Victoria Jelijeseva, Valtteri Kause ja Ilkka Sirniö.  
+Tuotteen oikeudet kuuluvat projektiryhmälle, johon kuuluu: Mikko Huuhka, Valtteri Kause ja Ilkka Sirniö.  
 
 ## 1.3 Laitevaatimukset
 
