@@ -11,7 +11,7 @@ Projektia toteuttamassa on seuraavat henkilöt:
 * Mikko Huuhka
 * Valtteri Kause
 * Ilkka Sirniö
-* Victoria Jelisejeva  
+ 
 
 ## 1.2 Tavoitteet ja tehtävät
 
@@ -29,20 +29,19 @@ Oikeudet muutoksiin seuraavilla henkilöillä:
 * Mikko Huuhka
 * Valtteri Kause
 * Ilkka Sirniö
-* Victoria Jelisejeva
+
 
 
 # 2. Projektiorganisaatio
 
 ## 2.1 Organisaation esittely
 
-Projektiryhmä koostuu neljästä henkilöstä joilla jokaisella on hyvin erityyppinen tausta ohjelmistoalalta. Ryhmän jäsenet ovat Mikko Huuhka, Valtteri Kause, Ilkka Simiö ja Victoria Jelisejeva.
+Projektiryhmä koostuu neljästä henkilöstä joilla jokaisella on hyvin erityyppinen tausta ohjelmistoalalta. Ryhmän jäsenet ovat Mikko Huuhka, Valtteri Kause, Ilkka Simiö.
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
 Scrummaster viikottain:
 * Viikko 1 : Mikko Huuhka
-* Viikko 2 : Victoria Jelisejeva
 * Viikko 3 : Ilkka Simiö
 * Viikko 4 : Valtteri Kause
 * Viikko 5 : Ei päätetty
@@ -52,7 +51,7 @@ Projektin eri roolit jaettuna ryhmän jäsenille :
 * Mikko Huuhka vastaa Tietokannoista, sen yhteyksistä ja avustaa Ilkkaa testauksessa
 * Ilkka Simiö vastaa tuotteen kokovaltaisesta testauksesta.
 * Valtteri Kause vastaa Ohjelmankehityksestä ja sivustojen tyylittelystä
-* Victoria Jelisejeva vastaa Ohjelmistokehityksestä ja sivuston tyylittelystä
+
 
 # 3. Projektin ajalliset tavoitteet
 	
